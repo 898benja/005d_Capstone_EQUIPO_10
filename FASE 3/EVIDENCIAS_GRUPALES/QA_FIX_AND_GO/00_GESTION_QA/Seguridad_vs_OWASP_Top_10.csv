@@ -1,0 +1,11 @@
+﻿Riesgo OWASP,Comprobado,Resultado,Límite o siguiente paso
+A01 Control de acceso,Dos pruebas nuevas de acceso cruzado a ocho rutas identificadas y suite Django,Cliente B y prestador B rechazados; 100 tests Django pasaron,"Cobertura dirigida de GET; faltan otras rutas, métodos y contexto de producción"
+A02 Fallas criptográficas,"Configuración Django, tokens y 166 archivos en escaneo de patrones",Sin coincidencias en patrones de alta confianza; check --deploy con advertencias,Escaneo limitado al árbol actual; falta historial y herramienta especializada
+A03 Inyección,SQL en búsqueda y filtros,4 tests de catálogo pasaron,Revisar XSS en navegador y mensajes
+A04 Diseño inseguro,Revisión del flujo de aprobación,Parcial,Revisión de amenazas por equipo
+A05 Configuración insegura,check --deploy,5 advertencias,Corregir para producción
+A06 Componentes vulnerables,pip-audit antes/después de DRF 3.18.2; npm audit con registro,"DRF: cinco avisos antes, cero en las seis dependencias reportadas después; npm: tres moderadas abiertas",Evaluar exposición npm y repetir auditorías en CI publicado
+A07 Autenticación,Tokens en suite Django y 11 intentos de login,Intento 11 recibió HTTP 429; test aislado pasó,Medir fuerza bruta y rate limit en entorno objetivo
+A08 Integridad de software,Workflow QA local,Sin ejecución en GitHub,Publicar y comprobar Actions
+A09 Registro y monitoreo,Patrones en logs históricos,Parcial,Clasificar 24 Traceback con log bruto
+A10 SSRF,No probado,No evaluado,Revisar URLs externas y superficies de entrada
