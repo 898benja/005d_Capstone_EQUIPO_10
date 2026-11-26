@@ -1,0 +1,10 @@
+Found 1 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+[2026-11-19 16:40:28,320] INFO services.views Solicitud #2 creada por cliente #1 al prestador #2
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.136s
+
+OK
+Destroying test database for alias 'default'...

@@ -1,0 +1,9 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\profile_search_26.py no_geo
+FECHA_HORA: 2026-11-26T04:00:51.442717-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+{"date": "2026-11-26T04:00:51.002518-03:00", "commit_base": "0bf69c4", "environment": "Django APIClient, SQLite temporal, 100 prestadores ficticios, sin red", "endpoint": "GET /api/v1/providers/?search=elect", "status_code": 200, "providers_seeded": 100, "query_count": 4, "sql_total_ms": 0.0, "request_elapsed_ms": 1061.612, "method_counts": {"SELECT": 4}, "result_count": 100}
+
+STDERR:
+

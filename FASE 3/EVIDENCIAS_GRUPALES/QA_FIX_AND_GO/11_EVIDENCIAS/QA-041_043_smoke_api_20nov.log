@@ -1,0 +1,5 @@
+2026-11-20 | FIX&GO 0bf69c4 | Backend Docker local | DRF APIClient con HTTP_HOST=localhost
+SMOKE-01 / QA-041 | GET /api/v1/health/ | HTTP 200 | database=ok | Aprobado
+SMOKE-02 / QA-042 | GET /api/v1/auth/me/ sin token | HTTP 401 | respuesta solo code/detail | Aprobado
+SMOKE-03 / QA-043 | POST /api/v1/auth/login/ con cuenta ficticia inexistente | HTTP 400 | has_token=False | Aprobado
+No se crearon usuarios, solicitudes ni pagos. APIClient valida la aplicación Django dentro del contenedor; no mide la red externa.

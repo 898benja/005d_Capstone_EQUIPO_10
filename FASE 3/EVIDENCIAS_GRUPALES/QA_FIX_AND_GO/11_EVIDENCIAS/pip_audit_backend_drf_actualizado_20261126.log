@@ -1,0 +1,10 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe -m pip_audit -r requirements.txt -f json
+FECHA_HORA: 2026-11-26T15:09:39.181943-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+{"dependencies": [{"name": "asgiref", "version": "3.12.1", "vulns": []}, {"name": "django", "version": "5.2.17", "vulns": []}, {"name": "djangorestframework", "version": "3.18.2", "vulns": []}, {"name": "python-dotenv", "version": "1.2.3", "vulns": []}, {"name": "sqlparse", "version": "0.6.0", "vulns": []}, {"name": "django-cors-headers", "version": "4.4.0", "vulns": []}], "fixes": []}
+
+STDERR:
+No known vulnerabilities found
+

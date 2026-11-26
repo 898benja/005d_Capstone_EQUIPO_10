@@ -1,0 +1,649 @@
+COMANDO: C:\Program Files\nodejs\node.exe node_modules\typescript\bin\tsc --noEmit
+FECHA_HORA: 2026-11-26T14:33:46.915271-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 2
+STDOUT:
+App.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+App.tsx(2,27): error TS2307: Cannot find module 'expo-status-bar' or its corresponding type declarations.
+App.tsx(3,30): error TS2307: Cannot find module 'expo-secure-store' or its corresponding type declarations.
+App.tsx(4,48): error TS2307: Cannot find module 'react-native-safe-area-context' or its corresponding type declarations.
+App.tsx(14,8): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+App.tsx(23,8): error TS6142: Module './src/screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+App.tsx(24,43): error TS6142: Module './src/ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+App.tsx(25,30): error TS6142: Module './src/provider-home' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/provider-home.tsx', but '--jsx' is not set.
+App.tsx(26,29): error TS6142: Module './src/information' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/information.tsx', but '--jsx' is not set.
+App.tsx(49,32): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+App.tsx(146,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(147,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(148,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(159,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(163,14): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(165,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(170,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(178,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(179,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(182,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(186,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(192,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(202,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(204,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(210,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(211,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(212,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(213,32): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(214,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(227,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(231,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(239,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(240,17): error TS2322: Type '{ key: any; id: any; session: any; run: (job: () => Promise<void>) => Promise<void>; busy: any; }' is not assignable to type '{ id: number; session: Session; run: Run; busy: boolean; }'.
+  Property 'key' does not exist on type '{ id: number; session: Session; run: Run; busy: boolean; }'.
+App.tsx(247,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(254,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(256,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(258,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(260,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(264,46): error TS7006: Parameter 'current' implicitly has an 'any' type.
+App.tsx(281,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(291,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(309,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(318,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(328,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(346,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+App.tsx(347,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+index.ts(1,39): error TS2307: Cannot find module 'expo' or its corresponding type declarations.
+index.ts(3,17): error TS6142: Module './App' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/App.tsx', but '--jsx' is not set.
+src/api.ts(12,23): error TS2591: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node` and then add 'node' to the types field in your tsconfig.
+src/billing.tsx(2,59): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/billing.tsx(3,71): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/billing.tsx(5,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/billing.tsx(6,48): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/billing.tsx(7,28): error TS6142: Module './wallet' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/wallet.tsx', but '--jsx' is not set.
+src/billing.tsx(60,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(61,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(61,29): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/billing.tsx(62,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(63,16): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(63,147): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(64,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(65,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(66,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(67,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(68,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(68,227): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/billing.tsx(69,26): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/billing.tsx(69,80): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(70,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(71,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(72,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(75,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(76,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(77,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(77,521): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(81,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(81,6): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/billing.tsx(82,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(83,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(84,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(85,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(86,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(87,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(88,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(89,61): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(90,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(91,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(94,55): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(95,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(96,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(97,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(98,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(103,18): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(105,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(105,6): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/billing.tsx(106,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(107,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(108,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(109,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(110,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(112,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(112,83): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(112,128): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(113,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(113,83): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(113,131): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(114,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(115,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(116,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(117,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(118,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(120,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(121,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(122,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(123,38): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(124,26): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(125,88): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(126,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(130,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(132,116): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(133,33): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(134,53): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(135,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(136,22): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(137,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(143,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(144,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(145,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(146,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(147,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(148,41): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/billing.tsx(148,46): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/billing.tsx(149,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(1,26): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/dispute.tsx(2,22): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/dispute.tsx(4,37): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/dispute.tsx(5,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/dispute.tsx(13,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(13,11): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/dispute.tsx(14,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(15,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(16,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(17,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(17,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(17,36): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ OPEN: string; REJECTED: string; REFUNDED: string; }'.
+src/dispute.tsx(17,145): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(17,207): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(18,44): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(19,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(20,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/dispute.tsx(21,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(1,26): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/evidence.tsx(2,35): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/evidence.tsx(3,30): error TS2307: Cannot find module 'expo-image-picker' or its corresponding type declarations.
+src/evidence.tsx(5,40): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/evidence.tsx(6,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/evidence.tsx(23,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(23,11): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/evidence.tsx(24,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(25,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(26,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(27,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(28,17): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/evidence.tsx(28,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(29,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(30,24): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(31,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(31,179): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/evidence.tsx(33,84): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(34,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(35,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(36,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/evidence.tsx(38,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(1,37): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/explore-map.tsx(2,107): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/explore-map.tsx(4,43): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/explore-map.tsx(5,24): error TS6142: Module './ServiceMap' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ServiceMap.tsx', but '--jsx' is not set.
+src/explore-map.tsx(7,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/explore-map.tsx(10,26): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(11,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(11,134): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(16,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(17,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(17,205): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(17,258): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(40,44): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/explore-map.tsx(47,26): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/explore-map.tsx(48,29): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/explore-map.tsx(48,88): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/explore-map.tsx(48,150): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/explore-map.tsx(52,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(53,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(54,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(55,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(56,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(57,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(58,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(60,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(61,53): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(61,329): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(64,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(65,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(66,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(67,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(68,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(69,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(69,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(69,90): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(70,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(70,150): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(72,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(72,94): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/explore-map.tsx(73,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(73,44): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(74,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(75,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(76,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(76,72): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(76,185): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(77,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(77,31): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(77,79): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(77,149): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/explore-map.tsx(78,18): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(78,20): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(78,45): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(78,126): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(79,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(80,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,23): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/explore-map.tsx(81,26): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,251): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,314): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,356): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,473): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,503): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(81,586): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/explore-map.tsx(83,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(84,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(84,168): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(85,24): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(85,117): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(86,26): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(86,119): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(90,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/explore-map.tsx(91,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(1,22): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/information.tsx(2,24): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/information.tsx(3,38): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(4,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(5,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(5,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(5,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(5,59): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(6,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(6,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(6,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(6,62): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(6,284): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(7,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(7,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(7,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(7,53): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(8,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(8,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(8,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(8,56): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(8,323): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(9,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(9,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(9,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(9,61): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(9,347): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(10,3): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(10,4): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/information.tsx(10,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(10,63): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/information.tsx(10,378): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/pick-cv.ts(1,26): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/pick-cv.ts(2,33): error TS2307: Cannot find module 'expo-document-picker' or its corresponding type declarations.
+src/pick-cv.ts(3,22): error TS2307: Cannot find module 'expo-file-system' or its corresponding type declarations.
+src/profile-photo.tsx(1,22): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/profile-photo.tsx(2,30): error TS2307: Cannot find module 'expo-image-picker' or its corresponding type declarations.
+src/profile-photo.tsx(4,26): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/profile-photo.tsx(5,34): error TS6142: Module './explore-map' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/explore-map.tsx', but '--jsx' is not set.
+src/profile-photo.tsx(6,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/profile-photo.tsx(8,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/profile-photo.tsx(9,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/profile-photo.tsx(10,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/profile-photo.tsx(11,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/profile-photo.tsx(12,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/profile-photo.tsx(19,24): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(1,37): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/provider-home.tsx(2,28): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/provider-home.tsx(4,49): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/provider-home.tsx(6,24): error TS6142: Module './ServiceMap' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ServiceMap.tsx', but '--jsx' is not set.
+src/provider-home.tsx(8,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/provider-home.tsx(18,59): error TS7006: Parameter 'job' implicitly has an 'any' type.
+src/provider-home.tsx(22,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(23,24): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(24,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(25,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(26,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(27,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(27,30): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/provider-home.tsx(27,35): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(27,110): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(28,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(35,30): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(36,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(36,85): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(39,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(40,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(41,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(42,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(43,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(44,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(45,23): error TS7006: Parameter 'job' implicitly has an 'any' type.
+src/provider-home.tsx(45,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(45,34): error TS2322: Type '{ key: any; }' is not assignable to type '{ children: ReactNode; compact?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/provider-home.tsx(46,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(47,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(48,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(49,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(51,33): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(51,34): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/provider-home.tsx(51,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(52,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(53,26): error TS7006: Parameter 'customer' implicitly has an 'any' type.
+src/provider-home.tsx(53,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(53,42): error TS2322: Type '{ key: any; }' is not assignable to type '{ children: ReactNode; compact?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/provider-home.tsx(53,60): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(53,104): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(54,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-home.tsx(55,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(1,37): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/provider-verification.tsx(2,28): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/provider-verification.tsx(5,48): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/provider-verification.tsx(6,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/provider-verification.tsx(24,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(24,11): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/provider-verification.tsx(25,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(26,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(27,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(27,109): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(27,204): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(28,16): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(28,119): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ DRAFT: string; PENDING: string; APPROVED: string; REJECTED: string; }'.
+src/provider-verification.tsx(29,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(30,63): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(31,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(32,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(33,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(34,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(35,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(36,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/provider-verification.tsx(37,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(1,37): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/screens.tsx(2,61): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/screens.tsx(3,30): error TS2307: Cannot find module 'expo-image-picker' or its corresponding type declarations.
+src/screens.tsx(16,63): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/screens.tsx(17,56): error TS6142: Module './billing' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/billing.tsx', but '--jsx' is not set.
+src/screens.tsx(18,24): error TS6142: Module './ServiceMap' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ServiceMap.tsx', but '--jsx' is not set.
+src/screens.tsx(19,28): error TS6142: Module './wallet' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/wallet.tsx', but '--jsx' is not set.
+src/screens.tsx(20,31): error TS6142: Module './evidence' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/evidence.tsx', but '--jsx' is not set.
+src/screens.tsx(21,30): error TS6142: Module './dispute' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/dispute.tsx', but '--jsx' is not set.
+src/screens.tsx(22,30): error TS6142: Module './profile-photo' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/profile-photo.tsx', but '--jsx' is not set.
+src/screens.tsx(23,38): error TS6142: Module './provider-verification' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/provider-verification.tsx', but '--jsx' is not set.
+src/screens.tsx(26,25): error TS6142: Module './explore-map' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/explore-map.tsx', but '--jsx' is not set.
+src/screens.tsx(61,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(62,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(63,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(68,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(73,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(76,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(80,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(80,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(81,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(84,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(90,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(91,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(99,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(105,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(111,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(112,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(113,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(114,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(115,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(117,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(118,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(119,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(120,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(121,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(122,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(123,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(124,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(125,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(126,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(131,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(141,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(149,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(184,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(221,22): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/screens.tsx(224,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(225,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(226,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(227,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(227,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(228,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(229,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(230,22): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(231,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(232,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(233,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(234,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(235,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(236,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(237,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(238,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(243,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(244,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(249,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(256,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(261,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(262,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(263,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(264,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(264,114): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ Mañana: number; Tarde: number; Noche: number; }'.
+src/screens.tsx(265,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(266,29): error TS7006: Parameter 'photo' implicitly has an 'any' type.
+src/screens.tsx(266,35): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/screens.tsx(266,43): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(267,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(267,109): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/screens.tsx(269,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(273,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(335,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(336,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(341,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(346,26): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(347,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(354,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(354,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(355,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(356,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(363,27): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/screens.tsx(364,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(364,15): error TS2322: Type '{ key: any; }' is not assignable to type '{ children: ReactNode; compact?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(365,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(366,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(367,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(368,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(374,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(383,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(391,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(466,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(467,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(469,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(471,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(476,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(477,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(478,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(478,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(479,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(480,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(481,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(482,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(484,130): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(486,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(491,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(500,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(500,14): error TS2741: Property 'children' is missing in type '{ compact: true; }' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(501,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(502,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(503,18): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ "quote/accept": string; "quote/reject": string; "quote/withdraw": string; cancel: string; start: string; complete: string; }'.
+src/screens.tsx(512,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(522,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(532,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(538,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(538,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(539,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(540,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(541,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(542,35): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(543,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(546,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(547,69): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(549,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(549,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(550,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(551,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(552,28): error TS7006: Parameter 'photo' implicitly has an 'any' type.
+src/screens.tsx(552,35): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(552,96): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(552,214): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(552,420): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/screens.tsx(553,43): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(554,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(555,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(556,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(556,100): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ Mañana: number; Tarde: number; Noche: number; }'.
+src/screens.tsx(557,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(561,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(561,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(562,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(563,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(564,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(566,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(567,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(570,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(571,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(578,17): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(588,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(600,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(600,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(601,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(602,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(608,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(615,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(631,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(639,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(646,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(652,62): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(652,77): error TS2322: Type '{ key: number; id: number; session: Session; status: any; run: Run; busy: boolean; }' is not assignable to type '{ id: number; session: Session; status: string; run: Run; busy: boolean; }'.
+  Property 'key' does not exist on type '{ id: number; session: Session; status: string; run: Run; busy: boolean; }'.
+src/screens.tsx(653,78): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(655,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(655,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(656,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(657,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(663,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(663,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(664,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(665,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(670,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(676,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(728,58): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(729,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(730,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(731,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(732,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(735,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(736,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(737,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(737,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(738,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(741,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(742,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(748,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(748,8): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(749,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(750,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(751,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(751,73): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/screens.tsx(752,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(752,74): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/screens.tsx(753,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(753,101): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/screens.tsx(754,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(754,96): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/screens.tsx(755,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(756,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(757,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(764,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(767,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(770,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(770,10): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/screens.tsx(771,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(772,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(772,111): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/screens.tsx(773,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(774,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(776,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(777,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(779,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(780,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(783,28): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/screens.tsx(788,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(792,28): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/screens.tsx(797,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(798,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(806,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(807,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(815,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(835,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(839,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(840,42): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(841,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/screens.tsx(847,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ServiceMap.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/ServiceMap.tsx(2,28): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/ServiceMap.tsx(3,25): error TS2307: Cannot find module 'react-native-webview' or its corresponding type declarations.
+src/ServiceMap.tsx(4,35): error TS2307: Cannot find module 'react-native-webview/lib/WebView' or its corresponding type declarations.
+src/ServiceMap.tsx(16,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ServiceMap.tsx(17,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ServiceMap.tsx(17,103): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ServiceMap.web.tsx(1,60): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/ServiceMap.web.tsx(2,28): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/ServiceMap.web.tsx(20,23): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ServiceMap.web.tsx(21,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(1,27): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/ui.tsx(10,8): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/ui.tsx(35,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(41,17): error TS7031: Binding element 'pressed' implicitly has an 'any' type.
+src/ui.tsx(49,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(51,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(58,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(59,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(60,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(74,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(86,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(88,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(95,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(181,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(184,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(185,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(186,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(186,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(187,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/ui.tsx(189,19): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/use-refresh.ts(1,43): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/use-refresh.ts(2,24): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/use-refresh.ts(23,58): error TS7006: Parameter 'state' implicitly has an 'any' type.
+src/wallet.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/wallet.tsx(2,22): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/wallet.tsx(4,33): error TS6142: Module './ui' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/ui.tsx', but '--jsx' is not set.
+src/wallet.tsx(5,26): error TS6142: Module './screens' was resolved to '<USER_HOME>/OneDrive/Documentos/ChatGPT/capstone/qa_work/fix_and_go_review_20261117/qa_work/qa_cierre_7/mobile/src/screens.tsx', but '--jsx' is not set.
+src/wallet.tsx(20,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(20,11): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; compact?: boolean | undefined; }'.
+src/wallet.tsx(21,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(22,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(23,14): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(24,12): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(24,14): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(24,75): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/wallet.tsx(25,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+tsconfig.json(2,14): error TS6053: File 'expo/tsconfig.base' not found.
+
+STDERR:
+

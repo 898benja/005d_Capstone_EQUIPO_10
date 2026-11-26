@@ -1,0 +1,23 @@
+COMANDO: docker compose --env-file .env.docker exec/restart/exec (stack completo, SQLite y media ficticios)
+FECHA_HORA: 2026-11-26T16:39:02.752572-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+MARCADOR_FICTICIO: 0afd57e53c634a5dbe6398fdf604b81a
+CREAR_EXIT: 0
+CREAR_STDOUT: CREATED 1 True
+CREAR_STDERR: 
+RESTART_EXIT: 0
+RESTART_STDOUT: 
+RESTART_STDERR: Container qa_cierre_7-mobile-1 Restarting 
+ Container qa_cierre_7-backend-1 Restarting 
+ Container qa_cierre_7-mobile-1 Started 
+ Container qa_cierre_7-backend-1 Started
+RECUPERACION_API_Y_WEB_SEGUNDOS: 12.579
+HEALTH: {"status": "ok", "service": "fix-and-go-api", "database": "ok", "timestamp": "2026-11-26T19:39:16.037383+00:00", "debug": true}
+VERIFICAR_EXIT: 0
+VERIFICAR_STDOUT: PERSISTED 1 True
+VERIFICAR_STDERR: 
+RESULTADO: Aprobado localmente; API/web <120 s y datos SQLite/media conservados
+LIMPIEZA_EXIT: 0
+LIMPIEZA_STDOUT: CLEANED
+LIMPIEZA_STDERR: 

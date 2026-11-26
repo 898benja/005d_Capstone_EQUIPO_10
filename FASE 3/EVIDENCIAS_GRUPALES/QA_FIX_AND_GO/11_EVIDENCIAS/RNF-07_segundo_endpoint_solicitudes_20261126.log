@@ -1,0 +1,30 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\benchmark_request_create_26.py
+FECHA_HORA: 2026-11-26T04:02:32.956806-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+{"date": "2026-11-26T04:02:32.491137-03:00", "commit_base": "0bf69c4", "endpoint": "POST /api/v1/requests/", "environment": "Django APIClient, SQLite temporal, solicitudes ficticias, correo en memoria", "warmup_requests": 1, "measured_requests": 20, "concurrency": 1, "http_201": 20, "errors": 0, "p50_ms": 76.78165001561865, "p95_ms": 89.72750004613772, "p99_ms": 90.13629995752126, "max_ms": 90.13629995752126, "percentile_method": "nearest rank"}
+
+STDERR:
+[2026-11-26 04:02:30,688] INFO services.views Solicitud #1 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:30,947] INFO services.views Solicitud #2 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,026] INFO services.views Solicitud #3 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,097] INFO services.views Solicitud #4 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,174] INFO services.views Solicitud #5 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,255] INFO services.views Solicitud #6 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,328] INFO services.views Solicitud #7 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,405] INFO services.views Solicitud #8 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,478] INFO services.views Solicitud #9 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,554] INFO services.views Solicitud #10 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,640] INFO services.views Solicitud #11 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,714] INFO services.views Solicitud #12 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,792] INFO services.views Solicitud #13 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,884] INFO services.views Solicitud #14 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:31,967] INFO services.views Solicitud #15 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,050] INFO services.views Solicitud #16 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,145] INFO services.views Solicitud #17 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,230] INFO services.views Solicitud #18 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,311] INFO services.views Solicitud #19 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,386] INFO services.views Solicitud #20 creada por cliente #1 al prestador #2
+[2026-11-26 04:02:32,471] INFO services.views Solicitud #21 creada por cliente #1 al prestador #2
+

@@ -1,0 +1,38 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe manage.py test catalog accounts --verbosity 1
+FECHA_HORA: 2026-11-26T17:15:55.429654-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+Found 37 test(s).
+System check identified no issues (0 silenced).
+
+STDERR:
+Creating test database for alias 'default'...
+
+........[2026-11-26 17:14:42,895] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+[2026-11-26 17:14:42,911] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+.[2026-11-26 17:14:42,927] INFO services.views Solicitud #1 creada por cliente #1 al prestador #2
+............[2026-11-26 17:15:23,924] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 17:15:25,935] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 17:15:27,810] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 17:15:31,791] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-26 17:15:33,791] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-26 17:15:39,827] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-26 17:15:41,852] INFO accounts.views Login exitoso: usuario #1
+[2026-11-26 17:15:41,862] INFO accounts.views Logout: usuario #1
+.[2026-11-26 17:15:43,907] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-26 17:15:46,252] INFO accounts.views Login exitoso: usuario #1
+.[2026-11-26 17:15:48,532] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+[2026-11-26 17:15:48,545] INFO accounts.views Perfil de prestador #1 actualizado por usuario #1
+.[2026-11-26 17:15:50,713] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+..[2026-11-26 17:15:52,975] ERROR core.exceptions Error no manejado en API: RuntimeError
+[2026-11-26 17:15:52,975] ERROR django.request Internal Server Error: /api/v1/auth/register/
+.[2026-11-26 17:15:55,134] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+...
+----------------------------------------------------------------------
+Ran 37 tests in 72.538s
+
+OK
+Destroying test database for alias 'default'...
+
+

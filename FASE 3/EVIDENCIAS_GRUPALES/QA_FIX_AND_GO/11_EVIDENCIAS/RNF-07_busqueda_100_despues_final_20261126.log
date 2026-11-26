@@ -1,0 +1,9 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\execute_revision.py perf_scale 100 5 500 final
+FECHA_HORA: 2026-11-26T13:53:30.565422-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+{"date": "2026-11-26T13:53:30.204959-03:00", "commit_backend": "0bf69c4", "endpoint": "GET /api/v1/providers/ con search y coordenadas", "environment": "Windows local, Python venv, Django WSGI con threads, SQLite temporal aislada, loopback; no Docker", "providers_active_approved": 100, "warmup_requests": 10, "measured_requests": 500, "concurrency": 5, "http_200": 500, "errors": 0, "p50_ms": 652.955400000792, "p95_ms": 1014.517400006298, "p99_ms": 1084.9194000475109, "max_ms": 1253.7809000350535, "elapsed_s": 68.78923410002608, "criterion_reference": "p95 < 1000 ms con 5 usuarios y 100 prestadores (propuesta QA para escala)", "status": "Fallido", "percentile_method": "nearest rank", "warmup_errors": 0}
+
+STDERR:
+

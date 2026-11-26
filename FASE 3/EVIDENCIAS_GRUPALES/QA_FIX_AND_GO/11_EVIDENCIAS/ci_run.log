@@ -1,0 +1,503 @@
+mobile	UNKNOWN STEP	﻿2026-11-18T00:14:17.9791882Z Current runner version: '2.338.2'
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9807903Z ##[group]Runner Image Provisioner
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9808402Z Hosted Compute Agent
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9808797Z Version: 20261103.629
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9809195Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9809605Z Build Date: 2026-11-03T17:26:59Z
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9810074Z Worker ID: {c7918661-113b-4bff-bfa3-56a5772a6dac}
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9810478Z Region: southcentralus
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9810836Z Cloud: Azure
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9811157Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9812121Z ##[group]Operating System
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9812539Z Ubuntu
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9812838Z 26.04.1
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9813123Z LTS
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9813488Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9813805Z ##[group]Runner Image
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9814205Z Image: ubuntu-26.04
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9814534Z Version: 20261111.196.1
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9815273Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261111.196/images/ubuntu/Ubuntu2604-Readme.md
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9816129Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261111.196
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9816693Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9817470Z ##[group]GITHUB_TOKEN Permissions
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9819114Z Contents: read
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9819471Z Metadata: read
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9819817Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9821066Z Secret source: Actions
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9821600Z Cache mode: write
+mobile	UNKNOWN STEP	2026-11-18T00:14:17.9822207Z Prepare workflow directory
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.0054879Z Prepare all required actions
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.0084410Z Getting action download info
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.2342401Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.3087884Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4495340Z Complete job name: mobile
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4995514Z ##[group]Run actions/checkout@v4
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4995907Z with:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4996143Z   repository: 898benja/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4998360Z   token: ***
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4998591Z   ssh-strict: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4998827Z   ssh-user: git
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4999069Z   persist-credentials: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4999329Z   clean: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4999569Z   sparse-checkout-cone-mode: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.4999843Z   fetch-depth: 1
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5000073Z   fetch-tags: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5000314Z   show-progress: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5000550Z   lfs: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5000770Z   submodules: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5001012Z   set-safe-directory: true
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5001282Z   allow-unsafe-pr-checkout: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.5001649Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6737615Z Syncing repository: 898benja/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6738714Z ##[group]Getting Git version info
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6739380Z Working directory is '/home/runner/work/fix-and-go/fix-and-go'
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6740158Z [command]/usr/bin/git version
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6753100Z git version 2.56.1
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6764416Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6774287Z Temporarily overriding HOME='/home/runner/work/_temp/620ae315-404d-49e3-8431-b87b6e79ed43' before making global git config changes
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6777459Z Adding repository directory to the temporary git global config as a safe directory
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6778418Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fix-and-go/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6827781Z Deleting the contents of '/home/runner/work/fix-and-go/fix-and-go'
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6828648Z ##[group]Initializing the repository
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6847782Z [command]/usr/bin/git init /home/runner/work/fix-and-go/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6905487Z hint: Using 'master' as the name for the initial branch. This default branch name
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6906589Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6907745Z hint: to use in all of your new repositories, which will suppress this warning,
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6908144Z hint: call:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6908616Z hint:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6908906Z hint: 	git config --global init.defaultBranch <name>
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6909341Z hint:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6909677Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6910161Z hint: 'development'. The just-created branch can be renamed via this command:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6910543Z hint:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6910879Z hint: 	git branch -m <name>
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6911131Z hint:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6911460Z hint: Disable this message with "git config set advice.defaultBranchName false"
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6913903Z Initialized empty Git repository in /home/runner/work/fix-and-go/fix-and-go/.git/
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6928655Z [command]/usr/bin/git remote add origin https://github.com/898benja/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6978574Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6979242Z ##[group]Disabling automatic garbage collection
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.6981572Z [command]/usr/bin/git config --local gc.auto 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7013737Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7014339Z ##[group]Setting up auth
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7018663Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7045052Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7377641Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7403998Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7611095Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7636046Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7835323Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7864044Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7864611Z ##[group]Fetching the repository
+mobile	UNKNOWN STEP	2026-11-18T00:14:18.7869590Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f375cb54826a57b38729be3ecff726b2d03cb0b2:refs/remotes/origin/codex/fix-pdf-upload
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3428862Z From https://github.com/898benja/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3429563Z  * [new ref]         f375cb54826a57b38729be3ecff726b2d03cb0b2 -> origin/codex/fix-pdf-upload
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3433417Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3434023Z ##[group]Determining the checkout info
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3435356Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3439584Z [command]/usr/bin/git sparse-checkout disable
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3584534Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3609979Z ##[group]Checking out the ref
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3613033Z [command]/usr/bin/git checkout --progress --force -B codex/fix-pdf-upload refs/remotes/origin/codex/fix-pdf-upload
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3763509Z Switched to a new branch 'codex/fix-pdf-upload'
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3768028Z branch 'codex/fix-pdf-upload' set up to track 'origin/codex/fix-pdf-upload'.
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3772589Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3804655Z [command]/usr/bin/git log -1 --format=%H
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.3823727Z f375cb54826a57b38729be3ecff726b2d03cb0b2
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4056843Z ##[group]Run actions/setup-node@v4
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4057582Z with:
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4057985Z   node-version: 24
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4058426Z   cache: npm
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4058929Z   cache-dependency-path: mobile/package-lock.json
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4059623Z   always-auth: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4060241Z   check-latest: false
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4065370Z   token: ***
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4065786Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4943342Z Found in cache @ /opt/hostedtoolcache/node/24.22.2/x64
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4945607Z (node:2192) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4948185Z (Use `node --trace-deprecation ...` to show where the warning was created)
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.4949973Z ##[group]Environment details
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.7448106Z node: v24.22.2
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.7448978Z npm: 11.19.1
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.7449742Z yarn: 1.22.22
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.7451468Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.7461607Z [command]/opt/hostedtoolcache/node/24.22.2/x64/bin/npm config get cache
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.8153545Z /home/runner/.npm
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.9707652Z Cache hit for: node-cache-Linux-x64-npm-897173e15fc888b51585a21569f572b201a1a9eff96ca71ab7fef9de684ca845
+mobile	UNKNOWN STEP	2026-11-18T00:14:19.9778453Z (node:2192) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.1459092Z Received 134217728 of 144640978 (92.8%), 128.1 MBs/sec
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.3432519Z Received 144640978 of 144640978 (100.0%), 115.0 MBs/sec
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.3432913Z Cache Size: ~138 MB (144640978 B)
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.3477531Z [command]/usr/bin/tar -xf /home/runner/work/_temp/d1bb201b-fb2d-43f5-8d37-09a8a0d524e1/cache.tzst -P -C /home/runner/work/fix-and-go/fix-and-go --use-compress-program unzstd
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5392100Z Cache restored successfully
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5452443Z Cache restored from key: node-cache-Linux-x64-npm-897173e15fc888b51585a21569f572b201a1a9eff96ca71ab7fef9de684ca845
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5629977Z ##[group]Run npm ci
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5630171Z ^[[36;1mnpm ci^[[0m
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5678216Z shell: /usr/bin/bash -e {0}
+mobile	UNKNOWN STEP	2026-11-18T00:14:21.5678401Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.3953450Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.3959736Z added 507 packages, and audited 508 packages in 7s
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.3960094Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.3960275Z 44 packages are looking for funding
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.3960590Z   run `npm fund` for details
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4691508Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4692099Z 28 vulnerabilities (2 moderate, 26 high)
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4692364Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4692578Z To address all issues (including breaking changes), run:
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4692918Z   npm audit fix --force
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4693062Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.4693186Z Run `npm audit` for details.
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.5536757Z ##[group]Run npm run typecheck
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.5537048Z ^[[36;1mnpm run typecheck^[[0m
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.5590012Z shell: /usr/bin/bash -e {0}
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.5590255Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.6304933Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.6305531Z > mobile@1.0.0 typecheck
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.6305888Z > tsc --noEmit
+mobile	UNKNOWN STEP	2026-11-18T00:14:28.6306076Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.7434657Z ##[group]Run npm test
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.7434825Z ^[[36;1mnpm test^[[0m
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.7474238Z shell: /usr/bin/bash -e {0}
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.7474396Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.8166546Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.8166999Z > mobile@1.0.0 test
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.8167403Z > node --test tests/*.test.mjs
+mobile	UNKNOWN STEP	2026-11-18T00:14:29.8167547Z 
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1879627Z ✔ envía token y JSON al endpoint de Django (18.757162ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1908367Z ✔ login no envía Authorization (0.539864ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1938854Z ✔ conserva el código 401 para cerrar sesión (1.148093ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1969845Z ✔ expone errores de validación por campo (0.749354ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1988352Z ✔ presenta credenciales inválidas sin detalles técnicos (0.856468ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1989015Z ✔ respuesta HTML no se interpreta como JSON válido (0.449607ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.1989654Z ✔ fallo de red entrega un mensaje recuperable (0.323725ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2001957Z ✔ catálogos recorren páginas sin seguir URLs externas (0.509238ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2003130Z ✔ health valida identidad del servidor (0.439471ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2003789Z ✔ no pierde errores de campo cuando hay un error general (0.461945ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2004303Z ✔ no muestra HTML ni trazas del servidor (0.284324ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2004835Z ✔ un reclamo inexistente puede responder JSON null (0.201287ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2005352Z ✔ una respuesta vacía 204 es válida (0.124379ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2005964Z ✔ un error HTML 503 muestra disponibilidad sin detalles técnicos (0.259256ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2006634Z ✔ una respuesta JSON malformada no pasa por una respuesta válida (0.247879ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2007571Z ✔ un 401 de actualización notifica solo el token afectado y permite desuscribir (0.328592ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2035750Z ✔ rechaza coordenadas inválidas y acepta Santiago (0.554757ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2036646Z ✔ mensajes inválidos y prestadores desconocidos no activan navegación (0.217813ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2037654Z ✔ web PDF data URL preserves exact document bytes without its prefix (1.062713ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2038236Z ✔ native raw Base64 is unchanged (0.135137ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2038804Z ✔ missing, malformed and non-Base64 inputs are rejected (0.266046ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.2039488Z ✔ 3 MB boundary uses decoded size and rejects even one extra byte (75.225237ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3362068Z ✔ el siguiente paso depende de pago confirmado, no solo cotización aceptada (0.697826ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3363226Z ✔ el reembolso domina el estado antiguo del trabajo (0.247708ms)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3456698Z ℹ tests 24
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3457035Z ℹ suites 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3457399Z ℹ pass 24
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3457700Z ℹ fail 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3458021Z ℹ cancelled 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3458251Z ℹ skipped 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3458443Z ℹ todo 0
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3458676Z ℹ duration_ms 505.317061
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3590092Z ##[group]Run npx expo install --check
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3590311Z ^[[36;1mnpx expo install --check^[[0m
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3630536Z shell: /usr/bin/bash -e {0}
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.3630687Z ##[endgroup]
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.7896399Z Dependencies are up to date
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.8927132Z Post job cleanup.
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.9677887Z (node:2348) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.9678329Z (Use `node --trace-deprecation ...` to show where the warning was created)
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.9680442Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-897173e15fc888b51585a21569f572b201a1a9eff96ca71ab7fef9de684ca845, not saving cache.
+mobile	UNKNOWN STEP	2026-11-18T00:14:30.9796639Z Post job cleanup.
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0313851Z [command]/usr/bin/git version
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0346077Z git version 2.56.1
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0388110Z Temporarily overriding HOME='/home/runner/work/_temp/bda06240-df31-4b18-912c-33df531176d7' before making global git config changes
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0389118Z Adding repository directory to the temporary git global config as a safe directory
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0389977Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fix-and-go/fix-and-go
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0411088Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0427691Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0670254Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0684323Z http.https://github.com/.extraheader
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0692573Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0722856Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0954172Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.0978659Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.1309753Z Cleaning up orphan processes
+mobile	UNKNOWN STEP	2026-11-18T00:14:31.1553719Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+backend	UNKNOWN STEP	﻿2026-11-18T00:14:17.8657749Z Current runner version: '2.338.2'
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8678071Z ##[group]Runner Image Provisioner
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8678829Z Hosted Compute Agent
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8679256Z Version: 20261103.629
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8679693Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8680234Z Build Date: 2026-11-03T17:26:59Z
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8680740Z Worker ID: {ee254547-a37d-4f41-abe3-e5a70d1563c9}
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8681254Z Region: us-east-1
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8681668Z Cloud: AWS
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8682042Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8683498Z ##[group]Operating System
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8683933Z Ubuntu
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8684311Z 26.04.1
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8684686Z LTS
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8685038Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8685437Z ##[group]Runner Image
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8685883Z Image: ubuntu-26.04
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8686293Z Version: 20261111.82.6
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8687307Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261111.82/images/ubuntu/Ubuntu2604-Readme.md
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8688436Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261111.82
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8689138Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8690150Z ##[group]GITHUB_TOKEN Permissions
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8691893Z Contents: read
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8692549Z Metadata: read
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8692959Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8694601Z Secret source: Actions
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8695321Z Cache mode: write
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8695926Z Prepare workflow directory
+backend	UNKNOWN STEP	2026-11-18T00:14:17.8975591Z Prepare all required actions
+backend	UNKNOWN STEP	2026-11-18T00:14:17.9011995Z Getting action download info
+backend	UNKNOWN STEP	2026-11-18T00:14:18.0427621Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+backend	UNKNOWN STEP	2026-11-18T00:14:20.5232769Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8102570Z Complete job name: backend
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8731466Z ##[group]Run actions/checkout@v4
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8732401Z with:
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8732856Z   repository: 898benja/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8736111Z   token: ***
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8736515Z   ssh-strict: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8736935Z   ssh-user: git
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8737367Z   persist-credentials: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8737819Z   clean: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8738269Z   sparse-checkout-cone-mode: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8738748Z   fetch-depth: 1
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8739180Z   fetch-tags: false
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8739603Z   show-progress: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8740029Z   lfs: false
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8740462Z   submodules: false
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8740887Z   set-safe-directory: true
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8741345Z   allow-unsafe-pr-checkout: false
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8742001Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8742732Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:20.8743415Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1340047Z Syncing repository: 898benja/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1342410Z ##[group]Getting Git version info
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1343070Z Working directory is '/home/runner/work/fix-and-go/fix-and-go'
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1344055Z [command]/usr/bin/git version
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1344471Z git version 2.56.1
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1354913Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1365817Z Temporarily overriding HOME='/home/runner/work/_temp/05886031-b1fb-455e-835f-2c335f429ce4' before making global git config changes
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1366874Z Adding repository directory to the temporary git global config as a safe directory
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1369563Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fix-and-go/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1948694Z Deleting the contents of '/home/runner/work/fix-and-go/fix-and-go'
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1951173Z ##[group]Initializing the repository
+backend	UNKNOWN STEP	2026-11-18T00:14:25.1955344Z [command]/usr/bin/git init /home/runner/work/fix-and-go/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2585096Z hint: Using 'master' as the name for the initial branch. This default branch name
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2586080Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2586715Z hint: to use in all of your new repositories, which will suppress this warning,
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2587131Z hint: call:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2587395Z hint:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2587787Z hint: 	git config --global init.defaultBranch <name>
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2588118Z hint:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2588517Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2588986Z hint: 'development'. The just-created branch can be renamed via this command:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2589362Z hint:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2589666Z hint: 	git branch -m <name>
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2589944Z hint:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2590305Z hint: Disable this message with "git config set advice.defaultBranchName false"
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2628363Z Initialized empty Git repository in /home/runner/work/fix-and-go/fix-and-go/.git/
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2636853Z [command]/usr/bin/git remote add origin https://github.com/898benja/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2720421Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2721079Z ##[group]Disabling automatic garbage collection
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2723661Z [command]/usr/bin/git config --local gc.auto 0
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2746944Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2747537Z ##[group]Setting up auth
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2752043Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+backend	UNKNOWN STEP	2026-11-18T00:14:25.2774790Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+backend	UNKNOWN STEP	2026-11-18T00:14:25.5875361Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+backend	UNKNOWN STEP	2026-11-18T00:14:25.5899189Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6071313Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6093803Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6265308Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6290230Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6290812Z ##[group]Fetching the repository
+backend	UNKNOWN STEP	2026-11-18T00:14:25.6297034Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f375cb54826a57b38729be3ecff726b2d03cb0b2:refs/remotes/origin/codex/fix-pdf-upload
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0895194Z From https://github.com/898benja/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0895876Z  * [new ref]         f375cb54826a57b38729be3ecff726b2d03cb0b2 -> origin/codex/fix-pdf-upload
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0899300Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0899717Z ##[group]Determining the checkout info
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0901205Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0907393Z [command]/usr/bin/git sparse-checkout disable
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0993421Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+backend	UNKNOWN STEP	2026-11-18T00:14:26.0994905Z ##[group]Checking out the ref
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1003726Z [command]/usr/bin/git checkout --progress --force -B codex/fix-pdf-upload refs/remotes/origin/codex/fix-pdf-upload
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1172853Z Switched to a new branch 'codex/fix-pdf-upload'
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1188284Z branch 'codex/fix-pdf-upload' set up to track 'origin/codex/fix-pdf-upload'.
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1192788Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1243204Z [command]/usr/bin/git log -1 --format=%H
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1259424Z f375cb54826a57b38729be3ecff726b2d03cb0b2
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1465136Z ##[group]Run actions/setup-python@v5
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1465416Z with:
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1465668Z   python-version: 3.13
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1465904Z   check-latest: false
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1467780Z   token: ***
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1468020Z   update-environment: true
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1468282Z   allow-prereleases: false
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1468538Z   freethreaded: false
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1468780Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1469083Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:26.1469460Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:26.2481593Z ##[group]Installed versions
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7627818Z (node:2365) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7628615Z (Use `node --trace-deprecation ...` to show where the warning was created)
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7629224Z Successfully set up CPython (3.13.18)
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7629864Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7754157Z ##[group]Run pip install -r requirements.txt
+backend	UNKNOWN STEP	2026-11-18T00:14:26.7754802Z ^[[36;1mpip install -r requirements.txt^[[0m
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8175484Z shell: /usr/bin/bash -e {0}
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8175835Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8176269Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8176745Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8177140Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8177555Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8177902Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8178259Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8178624Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+backend	UNKNOWN STEP	2026-11-18T00:14:26.8178962Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:32.3293366Z Collecting asgiref==3.12.1 (from -r requirements.txt (line 1))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.4384193Z   Downloading asgiref-3.12.1-py3-none-any.whl.metadata (9.4 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.5150230Z Collecting Django==5.2.17 (from -r requirements.txt (line 2))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.5563255Z   Downloading django-5.2.17-py3-none-any.whl.metadata (4.1 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.5889952Z Collecting djangorestframework==3.16.1 (from -r requirements.txt (line 3))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.6233364Z   Downloading djangorestframework-3.16.1-py3-none-any.whl.metadata (11 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.6552736Z Collecting python-dotenv==1.2.3 (from -r requirements.txt (line 4))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.6868804Z   Downloading python_dotenv-1.2.3-py3-none-any.whl.metadata (29 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.7254093Z Collecting sqlparse==0.6.0 (from -r requirements.txt (line 5))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.7596773Z   Downloading sqlparse-0.6.0-py3-none-any.whl.metadata (6.0 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.7913167Z Collecting django-cors-headers==4.4.0 (from -r requirements.txt (line 6))
+backend	UNKNOWN STEP	2026-11-18T00:14:32.8240565Z   Downloading django_cors_headers-4.4.0-py3-none-any.whl.metadata (16 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:32.9761163Z Collecting Pillow==13.0.0 (from -r requirements.txt (line 7))
+backend	UNKNOWN STEP	2026-11-18T00:14:33.0101332Z   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.0495946Z Downloading asgiref-3.12.1-py3-none-any.whl (25 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.0919167Z Downloading django-5.2.17-py3-none-any.whl (8.3 MB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.3388168Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 45.8 MB/s  0:00:00
+backend	UNKNOWN STEP	2026-11-18T00:14:33.3750391Z Downloading djangorestframework-3.16.1-py3-none-any.whl (1.1 MB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.3826742Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 140.0 MB/s  0:00:00
+backend	UNKNOWN STEP	2026-11-18T00:14:33.4143631Z Downloading python_dotenv-1.2.3-py3-none-any.whl (22 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.4478712Z Downloading sqlparse-0.6.0-py3-none-any.whl (50 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.4829126Z Downloading django_cors_headers-4.4.0-py3-none-any.whl (12 kB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.5162439Z Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+backend	UNKNOWN STEP	2026-11-18T00:14:33.5587783Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 167.6 MB/s  0:00:00
+backend	UNKNOWN STEP	2026-11-18T00:14:33.9841252Z Installing collected packages: sqlparse, python-dotenv, Pillow, asgiref, Django, djangorestframework, django-cors-headers
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4059316Z 
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4070472Z Successfully installed Django-5.2.17 Pillow-13.0.0 asgiref-3.12.1 django-cors-headers-4.4.0 djangorestframework-3.16.1 python-dotenv-1.2.3 sqlparse-0.6.0
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4717349Z ##[group]Run python manage.py check
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4717703Z ^[[36;1mpython manage.py check^[[0m
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4735554Z shell: /usr/bin/bash -e {0}
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4735810Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4736153Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4736555Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4736941Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4737340Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4737674Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4738062Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4738403Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+backend	UNKNOWN STEP	2026-11-18T00:14:35.4738692Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0311006Z System check identified no issues (0 silenced).
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0977681Z ##[group]Run python manage.py makemigrations --check --dry-run
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0978101Z ^[[36;1mpython manage.py makemigrations --check --dry-run^[[0m
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0998243Z shell: /usr/bin/bash -e {0}
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0998566Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0998880Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0999274Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.0999698Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+backend	UNKNOWN STEP	2026-11-18T00:14:37.1000092Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.1000447Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.1000812Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.1001157Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+backend	UNKNOWN STEP	2026-11-18T00:14:37.1001497Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:37.3624346Z No changes detected
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4301417Z ##[group]Run python manage.py test
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4301731Z ^[[36;1mpython manage.py test^[[0m
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4320660Z shell: /usr/bin/bash -e {0}
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4320929Z env:
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4321235Z   DJANGO_SECRET_KEY: ci-only-key-for-isolated-tests-not-for-deployment
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4321656Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4322072Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4322639Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4322982Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4323336Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4323707Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+backend	UNKNOWN STEP	2026-11-18T00:14:37.4324019Z ##[endgroup]
+backend	UNKNOWN STEP	2026-11-18T00:14:38.4153619Z Creating test database for alias 'default'...
+backend	UNKNOWN STEP	2026-11-18T00:14:39.3777679Z ...[2026-11-17 21:14:39,377] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:39.5137654Z .[2026-11-17 21:14:39,513] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:39.6486401Z .[2026-11-17 21:14:39,648] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:39.9200008Z .[2026-11-17 21:14:39,919] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:40.0577728Z ..[2026-11-17 21:14:40,057] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:40.4938216Z ..[2026-11-17 21:14:40,493] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:40.6280260Z [2026-11-17 21:14:40,627] INFO accounts.views Login exitoso: usuario #1
+backend	UNKNOWN STEP	2026-11-18T00:14:40.6314481Z [2026-11-17 21:14:40,631] INFO accounts.views Logout: usuario #1
+backend	UNKNOWN STEP	2026-11-18T00:14:40.7659361Z .[2026-11-17 21:14:40,765] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:40.9007060Z [2026-11-17 21:14:40,900] INFO accounts.views Login exitoso: usuario #1
+backend	UNKNOWN STEP	2026-11-18T00:14:41.0391472Z .[2026-11-17 21:14:41,038] INFO accounts.views Nuevo usuario registrado: #1 — rol: PROVIDER
+backend	UNKNOWN STEP	2026-11-18T00:14:41.0439096Z [2026-11-17 21:14:41,043] INFO accounts.views Perfil de prestador #1 actualizado por usuario #1
+backend	UNKNOWN STEP	2026-11-18T00:14:41.1817970Z .[2026-11-17 21:14:41,181] INFO accounts.views Nuevo usuario registrado: #1 — rol: PROVIDER
+backend	UNKNOWN STEP	2026-11-18T00:14:41.3197457Z ..[2026-11-17 21:14:41,319] ERROR core.exceptions Error no manejado en API: RuntimeError
+backend	UNKNOWN STEP	2026-11-18T00:14:41.3198417Z [2026-11-17 21:14:41,319] ERROR django.request Internal Server Error: /api/v1/auth/register/
+backend	UNKNOWN STEP	2026-11-18T00:14:41.4544563Z .[2026-11-17 21:14:41,453] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+backend	UNKNOWN STEP	2026-11-18T00:14:41.5024358Z ..[2026-11-17 21:14:41,502] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+backend	UNKNOWN STEP	2026-11-18T00:14:41.7864354Z .....................[2026-11-17 21:14:41,785] INFO services.views Solicitud #1 cancelada por cliente #1
+backend	UNKNOWN STEP	2026-11-18T00:14:41.8903163Z .......[2026-11-17 21:14:41,889] ERROR django.request Service Unavailable: /api/v1/webpay/return/
+backend	UNKNOWN STEP	2026-11-18T00:14:41.9225521Z ...[2026-11-17 21:14:41,922] INFO services.views Solicitud #1 cancelada por cliente #1
+backend	UNKNOWN STEP	2026-11-18T00:14:41.9901010Z .........[2026-11-17 21:14:41,989] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+backend	UNKNOWN STEP	2026-11-18T00:14:41.9931957Z [2026-11-17 21:14:41,992] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+backend	UNKNOWN STEP	2026-11-18T00:14:41.9984465Z .[2026-11-17 21:14:41,998] INFO services.views Solicitud #1 creada por cliente #1 al prestador #2
+backend	UNKNOWN STEP	2026-11-18T00:14:44.9513783Z ......[2026-11-17 21:14:44,950] ERROR core.exceptions Error no manejado en API: RuntimeError
+backend	UNKNOWN STEP	2026-11-18T00:14:45.2214955Z ....[2026-11-17 21:14:45,221] ERROR core.views Health check: falla de base de datos — DatabaseError
+backend	UNKNOWN STEP	2026-11-18T00:14:45.2215975Z [2026-11-17 21:14:45,221] ERROR django.request Service Unavailable: /api/v1/health/
+backend	UNKNOWN STEP	2026-11-18T00:14:45.2873879Z .....[2026-11-17 21:14:45,286] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.2910204Z [2026-11-17 21:14:45,290] INFO services.views Solicitud #1 cancelada por cliente #1
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3096261Z .[2026-11-17 21:14:45,309] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3165750Z .[2026-11-17 21:14:45,316] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3197714Z [2026-11-17 21:14:45,319] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3464127Z [2026-11-17 21:14:45,345] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3631945Z [2026-11-17 21:14:45,362] INFO services.views Servicio de solicitud #1 completado (marcado por usuario #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3700354Z [2026-11-17 21:14:45,369] INFO services.views Valoración de solicitud #1 creada por cliente #1 — 5★
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3786676Z .[2026-11-17 21:14:45,378] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3822839Z [2026-11-17 21:14:45,381] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3855624Z [2026-11-17 21:14:45,385] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3902845Z [2026-11-17 21:14:45,390] INFO services.views Solicitud #1 cancelada por cliente #1
+backend	UNKNOWN STEP	2026-11-18T00:14:45.3985499Z .[2026-11-17 21:14:45,398] INFO services.views Solicitud #2 creada por cliente #1 al prestador #2
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4111290Z .[2026-11-17 21:14:45,410] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4166714Z .[2026-11-17 21:14:45,416] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4442643Z ....[2026-11-17 21:14:45,443] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4628602Z .[2026-11-17 21:14:45,462] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4718256Z .[2026-11-17 21:14:45,471] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4748329Z [2026-11-17 21:14:45,474] INFO services.views Cotización #1 rechazada por cliente #1 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4783957Z [2026-11-17 21:14:45,478] INFO services.views Cotización #2 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4836860Z .[2026-11-17 21:14:45,483] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4866998Z [2026-11-17 21:14:45,486] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4941604Z .[2026-11-17 21:14:45,493] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.4975364Z [2026-11-17 21:14:45,497] INFO services.views Cotización #1 retirada por prestador #2 (solicitud #1)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5010074Z [2026-11-17 21:14:45,500] INFO services.views Cotización #2 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5058572Z .[2026-11-17 21:14:45,505] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5087003Z .
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5087612Z ----------------------------------------------------------------------
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5088042Z Ran 90 tests in 6.575s
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5088199Z 
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5088362Z OK
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5088657Z Destroying test database for alias 'default'...
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5093702Z Found 90 test(s).
+backend	UNKNOWN STEP	2026-11-18T00:14:45.5094089Z System check identified no issues (0 silenced).
+backend	UNKNOWN STEP	2026-11-18T00:14:45.6090943Z Post job cleanup.
+backend	UNKNOWN STEP	2026-11-18T00:14:45.6982320Z (node:2411) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+backend	UNKNOWN STEP	2026-11-18T00:14:45.6982943Z (Use `node --trace-deprecation ...` to show where the warning was created)
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7150415Z Post job cleanup.
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7794405Z [command]/usr/bin/git version
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7828303Z git version 2.56.1
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7854154Z Temporarily overriding HOME='/home/runner/work/_temp/f3f4e6db-994e-4b42-b6ac-32f5086f1a02' before making global git config changes
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7855345Z Adding repository directory to the temporary git global config as a safe directory
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7858185Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fix-and-go/fix-and-go
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7887863Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+backend	UNKNOWN STEP	2026-11-18T00:14:45.7912699Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8127783Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8155123Z http.https://github.com/.extraheader
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8164451Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8191038Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8386235Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8416540Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+backend	UNKNOWN STEP	2026-11-18T00:14:45.8728632Z Cleaning up orphan processes
+backend	UNKNOWN STEP	2026-11-18T00:14:45.9016647Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

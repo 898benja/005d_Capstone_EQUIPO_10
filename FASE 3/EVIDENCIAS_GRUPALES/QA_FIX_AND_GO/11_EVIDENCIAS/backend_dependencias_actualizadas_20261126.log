@@ -1,0 +1,29 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe -m pip install -r requirements.txt
+FECHA_HORA: 2026-11-26T15:08:55.846752-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+Requirement already satisfied: asgiref==3.12.1 in <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Lib\site-packages (from -r requirements.txt (line 1)) (3.12.1)
+Requirement already satisfied: Django==5.2.17 in <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Lib\site-packages (from -r requirements.txt (line 2)) (5.2.17)
+Collecting djangorestframework==3.18.2 (from -r requirements.txt (line 3))
+  Downloading djangorestframework-3.18.2-py3-none-any.whl.metadata (7.8 kB)
+Requirement already satisfied: python-dotenv==1.2.3 in <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Lib\site-packages (from -r requirements.txt (line 4)) (1.2.3)
+Requirement already satisfied: sqlparse==0.6.0 in <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Lib\site-packages (from -r requirements.txt (line 5)) (0.6.0)
+Requirement already satisfied: django-cors-headers==4.4.0 in <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Lib\site-packages (from -r requirements.txt (line 6)) (4.4.0)
+Requirement already satisfied: Pillow==13.0.0 in C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\site-packages (from -r requirements.txt (line 7)) (13.0.0)
+Requirement already satisfied: pypdf==6.21.4 in C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\site-packages (from -r requirements.txt (line 8)) (6.21.4)
+Requirement already satisfied: tzdata in C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\site-packages (from Django==5.2.17->-r requirements.txt (line 2)) (2026.6)
+Downloading djangorestframework-3.18.2-py3-none-any.whl (903 kB)
+   ---------------------------------------- 904.0/904.0 kB 14.0 MB/s  0:00:00
+Installing collected packages: djangorestframework
+  Attempting uninstall: djangorestframework
+    Found existing installation: djangorestframework 3.16.1
+    Uninstalling djangorestframework-3.16.1:
+      Successfully uninstalled djangorestframework-3.16.1
+Successfully installed djangorestframework-3.18.2
+
+STDERR:
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe -m pip install --upgrade pip
+

@@ -1,0 +1,6 @@
+2026-11-20 | FIX&GO backend Docker local, commit 0bf69c4
+Django test runner: billing.tests.BillingTests.test_complete_flow_with_materials_retry_receipt_and_messages | Ran 1 test | OK
+Pago demo rechazado -> FAILED; comprobante 404; chat 403
+Reintento aprobado -> DEMO_PAID; comprobante 200; chat disponible
+Checkout repetido conserva una sola PaymentOrder; aprobación repetida no duplica; rechazo posterior a pago -> 409
+Base temporal; no se ejecutó Webpay de integración ni hubo cobro real.

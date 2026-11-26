@@ -1,0 +1,14 @@
+COMANDO: C:\Program Files\nodejs\npm.cmd run typecheck
+FECHA_HORA: 2026-11-26T14:33:32.005387-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+
+> mobile@1.0.0 typecheck
+> tsc --noEmit
+
+
+STDERR:
+"tsc" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+

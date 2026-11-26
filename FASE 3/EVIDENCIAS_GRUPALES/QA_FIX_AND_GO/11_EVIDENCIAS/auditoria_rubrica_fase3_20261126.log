@@ -1,0 +1,12 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\audit_rubric_26.py
+FECHA_HORA: 2026-11-26T15:14:46.386877-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+RUBRICA_FILAS [(4, 15), (5, 25), (6, 20), (7, 5), (8, 5), (9, 20), (10, 10)]
+ARTEFACTOS 7 EXISTEN
+GIT_STATUS_ENTRIES 14
+SALIDA <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\outputs\QA_FIX_AND_GO_CIERRE_TECNICO_20261126\00_GESTION_QA\Auditoria_Rubrica_Fase3_20261126.md
+
+STDERR:
+

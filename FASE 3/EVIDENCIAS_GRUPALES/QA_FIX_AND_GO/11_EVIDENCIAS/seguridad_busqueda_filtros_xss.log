@@ -1,0 +1,19 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe manage.py test catalog.test_security_qa --noinput --verbosity 1
+FECHA_HORA: 2026-11-26T03:44:23.544580-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+Found 4 test(s).
+System check identified no issues (0 silenced).
+
+STDERR:
+Creating test database for alias 'default'...
+
+....
+----------------------------------------------------------------------
+Ran 4 tests in 46.465s
+
+OK
+Destroying test database for alias 'default'...
+
+

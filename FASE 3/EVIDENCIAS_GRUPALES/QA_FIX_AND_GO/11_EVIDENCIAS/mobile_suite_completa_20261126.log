@@ -1,0 +1,48 @@
+COMANDO: C:\Program Files\nodejs\npm.cmd test
+FECHA_HORA: 2026-11-26T15:06:37.303350-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+
+> mobile@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ envía token y JSON al endpoint de Django (238.094ms)
+✔ login no envía Authorization (0.9791ms)
+✔ conserva el código 401 para cerrar sesión (2.185ms)
+✔ expone errores de validación por campo (1.3006ms)
+✔ presenta credenciales inválidas sin detalles técnicos (1.4588ms)
+✔ respuesta HTML no se interpreta como JSON válido (1.2775ms)
+✔ fallo de red entrega un mensaje recuperable (0.7135ms)
+✔ catálogos recorren páginas sin seguir URLs externas (1.8353ms)
+✔ health valida identidad del servidor (1.1654ms)
+✔ no pierde errores de campo cuando hay un error general (1.2401ms)
+✔ no muestra HTML ni trazas del servidor (0.8372ms)
+✔ un reclamo inexistente puede responder JSON null (0.6169ms)
+✔ una respuesta vacía 204 es válida (0.371ms)
+✔ un error HTML 503 muestra disponibilidad sin detalles técnicos (0.7894ms)
+✔ una respuesta JSON malformada no pasa por una respuesta válida (0.7878ms)
+✔ un 401 de actualización notifica solo el token afectado y permite desuscribir (1.1383ms)
+✔ rechaza coordenadas inválidas y acepta Santiago (6.5034ms)
+✔ mensajes inválidos y prestadores desconocidos no activan navegación (60.6254ms)
+✔ web PDF data URL preserves exact document bytes without its prefix (67.7236ms)
+✔ native raw Base64 is unchanged (0.4006ms)
+✔ missing, malformed and non-Base64 inputs are rejected (0.6952ms)
+✔ 3 MB boundary uses decoded size and rejects even one extra byte (221.8643ms)
+✔ acepta PDF nativo y elimina prefijo del navegador (7.065ms)
+✔ rechaza carga ausente y archivo que no es PDF (1.1141ms)
+✔ acepta el límite de 3 MB y rechaza un byte más (58.7384ms)
+✔ rechaza PDF incompleto (0.4996ms)
+✔ el siguiente paso depende de pago confirmado, no solo cotización aceptada (8.8401ms)
+✔ el reembolso domina el estado antiguo del trabajo (0.4737ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1760.1761
+
+STDERR:
+

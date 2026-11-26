@@ -1,0 +1,20 @@
+COMANDO: docker compose --env-file .env.docker exec -T backend python -c <SQLITE_AND_MEDIA_SYNTHETIC_MARKER>
+FECHA_HORA: 2026-11-26T16:33:49.543455-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+MARCADOR_FICTICIO: 3f6b6aead48442519d6581d6db4ba655
+CREAR_EXIT: 0
+CREAR_STDOUT: CREATED 1 True
+CREAR_STDERR: 
+RESTART_EXIT: 0
+RESTART_STDOUT: 
+RESTART_STDERR: Container qa_cierre_7-backend-1 Restarting 
+ Container qa_cierre_7-backend-1 Started
+HEALTH_TRAS_REINICIO: {"status": "ok", "service": "fix-and-go-api", "database": "ok", "timestamp": "2026-11-26T19:33:39.114243+00:00", "debug": true}
+CONSULTA_EXIT: 0
+CONSULTA_STDOUT: PERSISTED 1 True
+CONSULTA_STDERR: 
+RESULTADO: Aprobado localmente; dato ficticio persistió tras reinicio
+LIMPIEZA_EXIT: 0
+LIMPIEZA_STDOUT: CLEANED
+LIMPIEZA_STDERR: 

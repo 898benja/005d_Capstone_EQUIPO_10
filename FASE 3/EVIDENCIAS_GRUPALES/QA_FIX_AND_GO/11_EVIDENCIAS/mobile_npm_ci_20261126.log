@@ -1,0 +1,15 @@
+COMANDO: C:\Program Files\nodejs\npm.cmd ci --prefer-offline --no-audit --no-fund
+FECHA_HORA: 2026-11-26T15:06:20.945973-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+
+added 505 packages in 37s
+
+STDERR:
+npm notice
+npm notice New major version of npm available! 10.9.0 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+

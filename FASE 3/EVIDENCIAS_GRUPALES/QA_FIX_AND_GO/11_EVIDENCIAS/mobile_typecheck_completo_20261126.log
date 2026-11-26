@@ -1,0 +1,12 @@
+COMANDO: C:\Program Files\nodejs\npm.cmd run typecheck
+FECHA_HORA: 2026-11-26T15:06:40.457168-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+
+> mobile@1.0.0 typecheck
+> tsc --noEmit
+
+
+STDERR:
+

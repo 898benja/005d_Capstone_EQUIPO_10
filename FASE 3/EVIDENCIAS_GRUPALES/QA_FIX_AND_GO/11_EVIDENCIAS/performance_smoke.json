@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-18T01:29:58.952537-03:00",
+  "endpoint": "http://127.0.0.1:18000/api/v1/health/",
+  "environment": "Windows-11-10.0.26200-SP0",
+  "method": "20 solicitudes secuenciales locales; sin carga ni cambios de datos",
+  "p95_ms": 67.17,
+  "samples": [
+    {
+      "n": 1,
+      "status": 200,
+      "ms": 623.29
+    },
+    {
+      "n": 2,
+      "status": 200,
+      "ms": 67.17
+    },
+    {
+      "n": 3,
+      "status": 200,
+      "ms": 28.19
+    },
+    {
+      "n": 4,
+      "status": 200,
+      "ms": 58.08
+    },
+    {
+      "n": 5,
+      "status": 200,
+      "ms": 65.23
+    },
+    {
+      "n": 6,
+      "status": 200,
+      "ms": 27.12
+    },
+    {
+      "n": 7,
+      "status": 200,
+      "ms": 20.18
+    },
+    {
+      "n": 8,
+      "status": 200,
+      "ms": 20.35
+    },
+    {
+      "n": 9,
+      "status": 200,
+      "ms": 27.56
+    },
+    {
+      "n": 10,
+      "status": 200,
+      "ms": 30.21
+    },
+    {
+      "n": 11,
+      "status": 200,
+      "ms": 10.67
+    },
+    {
+      "n": 12,
+      "status": 200,
+      "ms": 12.76
+    },
+    {
+      "n": 13,
+      "status": 200,
+      "ms": 17.43
+    },
+    {
+      "n": 14,
+      "status": 200,
+      "ms": 15.75
+    },
+    {
+      "n": 15,
+      "status": 200,
+      "ms": 32.14
+    },
+    {
+      "n": 16,
+      "status": 200,
+      "ms": 11.86
+    },
+    {
+      "n": 17,
+      "status": 200,
+      "ms": 13.8
+    },
+    {
+      "n": 18,
+      "status": 200,
+      "ms": 15.88
+    },
+    {
+      "n": 19,
+      "status": 200,
+      "ms": 10.79
+    },
+    {
+      "n": 20,
+      "status": 200,
+      "ms": 18.06
+    }
+  ],
+  "limitation": "No demuestra RNF-07: no LAN, concurrencia 5 ni 100 prestadores; commit del contenedor no confirmado."
+}

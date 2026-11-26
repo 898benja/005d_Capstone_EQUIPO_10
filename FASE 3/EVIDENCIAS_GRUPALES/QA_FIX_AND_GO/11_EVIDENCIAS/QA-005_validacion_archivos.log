@@ -1,0 +1,8 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\execute_revision.py pdf
+FECHA: 2026-11-25T22:19:13.066339-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+ESPERADO: rechazar contenido sin estructura PDF. OBTENIDO: aceptado; bytes= 133 DEF-002 REPRODUCIDO
+
+STDERR:

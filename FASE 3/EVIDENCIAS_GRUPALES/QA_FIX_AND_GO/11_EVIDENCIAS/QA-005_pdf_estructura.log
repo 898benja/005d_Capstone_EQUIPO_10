@@ -1,0 +1,15 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe manage.py test accounts.test_verification.PdfStructureTests --noinput --verbosity 1
+FECHA_HORA: 2026-11-26T03:32:24.249946-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+Found 2 test(s).
+System check identified no issues (0 silenced).
+
+STDERR:
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.008s
+
+OK
+

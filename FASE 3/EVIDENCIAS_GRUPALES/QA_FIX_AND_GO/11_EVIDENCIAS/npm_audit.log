@@ -1,0 +1,18 @@
+COMANDO: npm.cmd audit --json --audit-level=high
+FECHA_HORA: 2026-11-26T03:40:22.017893-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+{
+  "message": "request to https://registry.npmjs.org/-/npm/v1/security/audits/quick failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org",
+  "error": {
+    "summary": "",
+    "detail": ""
+  }
+}
+
+STDERR:
+npm warn audit request to https://registry.npmjs.org/-/npm/v1/security/audits/quick failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+npm error audit endpoint returned an error
+npm error A complete log of this run can be found in: <USER_HOME>\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f55a00d2-ceea-43c1-9d09-16fd66d8687c}\npm-cache\_logs\2026-11-26T06_40_13_792Z-debug-0.log
+

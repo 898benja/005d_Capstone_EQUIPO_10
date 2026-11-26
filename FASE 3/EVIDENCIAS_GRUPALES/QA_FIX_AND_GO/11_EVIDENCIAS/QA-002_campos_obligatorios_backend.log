@@ -1,0 +1,1 @@
+2026-11-19 | Backend local Docker, RegisterSerializer | Sin crear usuarios | first_name=False,last_name=False,email=False,password=False | error_field_keys=first_name,last_name,email,password

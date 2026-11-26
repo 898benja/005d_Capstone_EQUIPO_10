@@ -1,0 +1,32 @@
+✔ envía token y JSON al endpoint de Django (80.0174ms)
+✔ login no envía Authorization (1.3528ms)
+✔ conserva el código 401 para cerrar sesión (4.3537ms)
+✔ expone errores de validación por campo (2.2621ms)
+✔ presenta credenciales inválidas sin detalles técnicos (3.2572ms)
+✔ respuesta HTML no se interpreta como JSON válido (4.4749ms)
+✔ fallo de red entrega un mensaje recuperable (1.0032ms)
+✔ catálogos recorren páginas sin seguir URLs externas (2.1247ms)
+✔ health valida identidad del servidor (1.8152ms)
+✔ no pierde errores de campo cuando hay un error general (4.5075ms)
+✔ no muestra HTML ni trazas del servidor (7.55ms)
+✔ un reclamo inexistente puede responder JSON null (1.5402ms)
+✔ una respuesta vacía 204 es válida (0.6168ms)
+✔ un error HTML 503 muestra disponibilidad sin detalles técnicos (1.8427ms)
+✔ una respuesta JSON malformada no pasa por una respuesta válida (4.0158ms)
+✔ un 401 de actualización notifica solo el token afectado y permite desuscribir (1.5773ms)
+✔ rechaza coordenadas inválidas y acepta Santiago (6.8996ms)
+✔ mensajes inválidos y prestadores desconocidos no activan navegación (5.3535ms)
+✔ web PDF data URL preserves exact document bytes without its prefix (14.4148ms)
+✔ native raw Base64 is unchanged (0.3925ms)
+✔ missing, malformed and non-Base64 inputs are rejected (0.7105ms)
+✔ 3 MB boundary uses decoded size and rejects even one extra byte (295.6604ms)
+✔ el siguiente paso depende de pago confirmado, no solo cotización aceptada (2.5137ms)
+✔ el reembolso domina el estado antiguo del trabajo (0.453ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3333.317

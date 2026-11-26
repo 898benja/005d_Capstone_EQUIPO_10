@@ -1,0 +1,63 @@
+Creating test database for alias 'default'...
+
+...[2026-11-18 01:24:12,107] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-18 01:24:13,935] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-18 01:24:15,897] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-18 01:24:36,573] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-18 01:24:46,168] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-18 01:25:15,903] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-18 01:25:24,616] INFO accounts.views Login exitoso: usuario #1
+[2026-11-18 01:25:24,680] INFO accounts.views Logout: usuario #1
+.[2026-11-18 01:25:33,328] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-18 01:25:39,806] INFO accounts.views Login exitoso: usuario #1
+.[2026-11-18 01:25:46,915] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+[2026-11-18 01:25:47,019] INFO accounts.views Perfil de prestador #1 actualizado por usuario #1
+.[2026-11-18 01:25:56,403] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+..[2026-11-18 01:26:05,695] ERROR core.exceptions Error no manejado en API: RuntimeError
+[2026-11-18 01:26:05,696] ERROR django.request Internal Server Error: /api/v1/auth/register/
+.[2026-11-18 01:26:14,764] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-18 01:26:15,969] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+.....................[2026-11-18 01:26:24,449] INFO services.views Solicitud #1 cancelada por cliente #1
+.......[2026-11-18 01:26:26,845] ERROR django.request Service Unavailable: /api/v1/webpay/return/
+...[2026-11-18 01:26:27,438] INFO services.views Solicitud #1 cancelada por cliente #1
+.........[2026-11-18 01:26:28,609] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+[2026-11-18 01:26:28,675] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+.[2026-11-18 01:26:28,758] INFO services.views Solicitud #1 creada por cliente #1 al prestador #2
+......[2026-11-18 01:29:25,601] ERROR core.exceptions Error no manejado en API: RuntimeError
+....[2026-11-18 01:29:42,454] ERROR core.views Health check: falla de base de datos � DatabaseError
+[2026-11-18 01:29:42,455] ERROR django.request Service Unavailable: /api/v1/health/
+.....[2026-11-18 01:29:43,601] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:43,659] INFO services.views Solicitud #1 cancelada por cliente #1
+.[2026-11-18 01:29:43,891] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:44,003] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:44,050] INFO services.views Cotizaci�n #1 aceptada por cliente #1 (solicitud #1)
+[2026-11-18 01:29:44,461] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+[2026-11-18 01:29:44,889] INFO services.views Servicio de solicitud #1 completado (marcado por usuario #1)
+[2026-11-18 01:29:45,094] INFO services.views Valoraci�n de solicitud #1 creada por cliente #1 � 5\u2605
+.[2026-11-18 01:29:45,328] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:45,386] INFO services.views Cotizaci�n #1 aceptada por cliente #1 (solicitud #1)
+[2026-11-18 01:29:45,487] INFO services.views Cotizaci�n #1 aceptada por cliente #1 (solicitud #1)
+[2026-11-18 01:29:45,637] INFO services.views Solicitud #1 cancelada por cliente #1
+.[2026-11-18 01:29:45,834] INFO services.views Solicitud #2 creada por cliente #1 al prestador #2
+.[2026-11-18 01:29:46,202] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:46,507] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+....[2026-11-18 01:29:47,110] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:47,591] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:47,774] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:47,856] INFO services.views Cotizaci�n #1 rechazada por cliente #1 (solicitud #1)
+[2026-11-18 01:29:47,970] INFO services.views Cotizaci�n #2 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:48,222] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:48,349] INFO services.views Cotizaci�n #1 aceptada por cliente #1 (solicitud #1)
+.[2026-11-18 01:29:48,859] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+[2026-11-18 01:29:49,072] INFO services.views Cotizaci�n #1 retirada por prestador #2 (solicitud #1)
+[2026-11-18 01:29:49,269] INFO services.views Cotizaci�n #2 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.[2026-11-18 01:29:49,406] INFO services.views Cotizaci�n #1 creada por prestador #2 para solicitud #1 � $35,000 CLP
+.
+----------------------------------------------------------------------
+Ran 90 tests in 342.055s
+
+OK
+Destroying test database for alias 'default'...
+
+Found 90 test(s).
+System check identified no issues (0 silenced).

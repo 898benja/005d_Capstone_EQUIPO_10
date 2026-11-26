@@ -1,0 +1,20 @@
+Found 6 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+[2026-11-19 16:28:25,763] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+[2026-11-19 16:28:27,106] INFO accounts.views Login exitoso: usuario #1
+[2026-11-19 16:28:27,121] INFO accounts.views Logout: usuario #1
+.[2026-11-19 16:28:28,967] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+...[2026-11-19 16:28:37,209] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-11-19 16:28:37,250] INFO services.views Solicitud #1 cancelada por cliente #1
+.[2026-11-19 16:28:37,354] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-11-19 16:28:37,380] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+[2026-11-19 16:28:37,687] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+[2026-11-19 16:28:37,881] INFO services.views Servicio de solicitud #1 completado (marcado por usuario #1)
+[2026-11-19 16:28:37,961] INFO services.views Valoración de solicitud #1 creada por cliente #1 — 5★
+.
+----------------------------------------------------------------------
+Ran 6 tests in 14.161s
+
+OK
+Destroying test database for alias 'default'...

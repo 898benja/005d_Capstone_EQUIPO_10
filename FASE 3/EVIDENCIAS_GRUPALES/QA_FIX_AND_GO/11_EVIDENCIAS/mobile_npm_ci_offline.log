@@ -1,0 +1,22 @@
+COMANDO: npm.cmd ci --offline --ignore-scripts
+FECHA_HORA: 2026-11-26T03:45:13.440769-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+
+STDERR:
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\<USER_HOME>\\OneDrive\\Documentos\\ChatGPT\\capstone\\qa_work\\fix_and_go_review_20261117\\qa_work\\qa_cierre_7\\mobile\\node_modules',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir '<USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\fix_and_go_review_20261117\qa_work\qa_cierre_7\mobile\node_modules\plist\node_modules'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '<USER_HOME>\\OneDrive\\Documentos\\ChatGPT\\capstone\\qa_work\\fix_and_go_review_20261117\\qa_work\\qa_cierre_7\\mobile\\node_modules\\plist\\node_modules'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: <USER_HOME>\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{5a86a4da-6bca-416b-b7f7-6b41b5e891ff}\npm-cache\_logs\2026-11-26T06_44_51_733Z-debug-0.log
+

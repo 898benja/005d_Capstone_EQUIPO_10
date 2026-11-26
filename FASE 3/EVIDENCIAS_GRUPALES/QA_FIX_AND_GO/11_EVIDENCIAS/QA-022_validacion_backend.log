@@ -1,0 +1,1 @@
+2026-11-19 | Backend local Docker, consulta de solo lectura y serializers aislados | Solicitud 5: una valoracion score=5 | Prestador asociado: count=1, average=5.0 | score 0: invalido; score 6: invalido | BD: Rating.service_request OneToOneField

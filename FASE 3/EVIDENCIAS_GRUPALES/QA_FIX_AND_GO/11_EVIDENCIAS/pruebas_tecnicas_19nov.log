@@ -1,0 +1,12 @@
+Found 6 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+[2026-11-19 04:31:03,784] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+.[2026-11-19 04:31:11,075] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+[2026-11-19 04:31:18,372] INFO accounts.views Login exitoso: usuario #1
+.....
+----------------------------------------------------------------------
+Ran 6 tests in 25.846s
+
+OK
+Destroying test database for alias 'default'...

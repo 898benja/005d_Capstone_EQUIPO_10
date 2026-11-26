@@ -1,0 +1,11 @@
+Found 6 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+....[2026-11-19 16:35:25,970] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-11-19 16:35:26,008] INFO services.views Solicitud #1 cancelada por cliente #1
+..
+----------------------------------------------------------------------
+Ran 6 tests in 0.935s
+
+OK
+Destroying test database for alias 'default'...

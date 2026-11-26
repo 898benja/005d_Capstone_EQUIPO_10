@@ -1,0 +1,7 @@
+2026-11-20 | FIX&GO backend Docker local, commit 0bf69c4
+Django test runner con base temporal; datos demo reales no modificados
+7 pruebas: accounts.test_anonymous_and_invalid_token; accounts.test_client_cannot_edit_provider_profile; services.test_outsider_cannot_read_or_change; services.test_wrong_role_cannot_accept_or_quote; services.test_list_is_scoped_and_excludes_private_address; billing.test_outsider_and_wrong_roles_cannot_operate; billing.test_public_catalog_has_no_phone_or_private_profile | OK
+1 prueba: accounts.test_verification.VerificationTests.test_pending_provider_private_documents_and_admin_approval | OK
+1 prueba: billing.test_disputes.DisputeTests.test_refund_is_reviewed_once_and_cannot_be_charged_again | OK
+Total: 9 pruebas OK. Client no puede resolver reclamo (403); ajeno no puede ver/modificar solicitud; CV no se expone en catalogo.
+Límite: ejecución automatizada en Django; no reemplaza recorrido visual de cada pantalla.

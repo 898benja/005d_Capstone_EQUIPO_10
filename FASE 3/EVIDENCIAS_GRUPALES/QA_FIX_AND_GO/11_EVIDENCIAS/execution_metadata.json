@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-18",
+  "timezone": "America/Santiago",
+  "commit": "f375cb54826a57b38729be3ecff726b2d03cb0b2",
+  "executor": "Asistente, revisión de Felipe Arce pendiente",
+  "backend_python": "3.12.14",
+  "frontend_node": "26.13.1",
+  "os": "Windows 11",
+  "database": "SQLite de pruebas aislada; base del usuario no utilizada por Django test",
+  "commands": [
+    {
+      "id": "AUTO-01",
+      "command": "python manage.py test --noinput",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-02",
+      "command": "node --test tests/*.test.mjs",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-03",
+      "command": "node node_modules/typescript/bin/tsc --noEmit",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-04",
+      "command": "python manage.py check",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-05",
+      "command": "python manage.py makemigrations --check --dry-run",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-06",
+      "command": "gh run view 44206153910 --log",
+      "status": "Aprobado",
+      "exit_code": null
+    },
+    {
+      "id": "AUTO-07",
+      "command": "node node_modules/expo/bin/cli export --platform web",
+      "status": "Aprobado",
+      "exit_code": 0
+    },
+    {
+      "id": "AUTO-08",
+      "command": "Procedimiento QA-033",
+      "status": "No ejecutada",
+      "exit_code": null
+    }
+  ],
+  "ci_url": "https://github.com/898benja/fix-and-go/actions/runs/44206153910",
+  "manual_acceptance": "39 casos pendientes y 1 comprobación técnica aprobada; no implica cobertura de código"
+}

@@ -1,0 +1,5 @@
+Comando: node node_modules/typescript/bin/tsc --noEmit
+Fecha de corte: 2026-11-18
+Commit: f375cb54826a57b38729be3ecff726b2d03cb0b2
+Salida estándar y error:
+Código de salida: 0

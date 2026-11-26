@@ -1,0 +1,27 @@
+COMANDO: docker compose --env-file .env.docker exec/stop/start backend (SQLite en el mismo servicio)
+FECHA_HORA: 2026-11-26T16:37:44.853821-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+MARCADOR_FICTICIO: 2a2b665fd5ea4abd98e01ee693c01211
+CREAR_EXIT: 0
+CREAR_STDOUT: CREATED 1 True
+CREAR_STDERR: 
+STOP_EXIT: 0
+STOP_STDOUT: 
+STOP_STDERR: Container qa_cierre_7-backend-1 Stopping 
+ Container qa_cierre_7-backend-1 Stopped
+HEALTH_DURANTE_PARADA_HTTP: 0
+HEALTH_DURANTE_PARADA: URLError: <urlopen error timed out>
+START_EXIT: 0
+START_STDOUT: 
+START_STDERR: Container qa_cierre_7-backend-1 Starting 
+ Container qa_cierre_7-backend-1 Started
+RECUPERACION_SEGUNDOS: 27.366
+HEALTH_TRAS_INICIO: {"status": "ok", "service": "fix-and-go-api", "database": "ok", "timestamp": "2026-11-26T19:37:42.748965+00:00", "debug": true}
+VERIFICAR_EXIT: 0
+VERIFICAR_STDOUT: PERSISTED 1 True
+VERIFICAR_STDERR: 
+RESULTADO: Aprobado localmente; fallo controlado durante parada, recuperación <120 s y persistencia de SQLite/media
+LIMPIEZA_EXIT: 0
+LIMPIEZA_STDOUT: CLEANED
+LIMPIEZA_STDERR: 

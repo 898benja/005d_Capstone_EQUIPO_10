@@ -1,0 +1,14 @@
+COMANDO: docker compose --env-file .env.docker restart backend
+FECHA_HORA: 2026-11-26T16:32:50.595108-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+INICIO: 2026-11-26T16:31:54.562435-03:00
+RESTART_EXIT: 0
+RESTART_STDOUT: 
+RESTART_STDERR: Container qa_cierre_7-backend-1 Restarting 
+ Container qa_cierre_7-backend-1 Started
+TIEMPO_TOTAL_RECUPERACION_SEGUNDOS: 56.022
+POLL_SEGUNDOS: 38.735
+INTENTOS_HEALTH: 38
+HEALTH: {"status": "ok", "service": "fix-and-go-api", "database": "ok", "timestamp": "2026-11-26T19:32:50.552726+00:00", "debug": true}
+CRITERIO_PROPUESTO: <120 s; RESULTADO: Aprobado

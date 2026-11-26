@@ -1,0 +1,12 @@
+COMANDO: git log --all --format=%H|%aI|%s
+FECHA: 2026-11-25T22:19:12.727054-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+0bf69c46d1e24fdd64cdf23636c1855ac2137334|2026-11-17T21:48:34-03:00|Explain provider publication requirements in Django admin
+92d0f380a8b42ed98f174ab9a6b87092d495e39d|2026-11-17T21:25:05-03:00|Fix PDF onboarding uploads and verify complete demo service flow
+37fe2d30300e11e150563166b0a7268dd3e32908|2026-11-17T21:18:21-03:00|Merge pull request #1 from 898benja/codex/fix-pdf-upload
+f375cb54826a57b38729be3ecff726b2d03cb0b2|2026-11-17T19:49:42-03:00|Fix web PDF upload encoding for provider applications
+2ed89cabb2bd932de429563209107e2c4f2fe37b|2026-11-17T15:44:39-03:00|Improve service checkout and chat flow; complete provider onboarding and email notices
+
+STDERR:

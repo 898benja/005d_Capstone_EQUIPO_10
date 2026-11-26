@@ -1,0 +1,7 @@
+2026-11-20 | FIX&GO backend Docker local, commit 0bf69c4
+Django test runner: services.test_evidence.EvidenceTests.test_invalid_image_state_and_limit y test_private_upload_and_download | Ran 2 tests | OK
+Formato invalido -> HTTP 400; 10 fotos validas -> HTTP 201; foto 11 -> HTTP 400
+Prestador autorizado sube; cliente ve foto privada; usuario ajeno -> HTTP 404; no-store; salida JPEG sin EXIF
+Comprobacion aislada normalize con entrada de 2 MB + 1 byte -> rejected
+No se modificaron trabajos reales: pruebas Django usaron base y MEDIA_ROOT temporales.
+Alcance: backend. El usuario informó que el selector del dispositivo limita imágenes elegibles; no se probó la 11a en Android físico.

@@ -1,0 +1,6 @@
+2026-11-20 | FIX&GO MVP | Alcance basico de carga de CV
+Archivo PDF real menor a 3 MB: carga y postulacion completadas en QA-004 con capturas de Felipe.
+Selector web: filtro Archivo PDF observado en captura aportada por Felipe.
+Backend local 0bf69c4: vacio=False; texto_no_pdf=False; supera_3mb=False.
+QA-005 se cierra solo para estas variantes basicas del MVP. No incluye analisis estructural profundo del PDF.
+Riesgo tecnico de validacion estructural registrado separadamente como DEF-002; aceptado para la entrega MVP, correccion pendiente.

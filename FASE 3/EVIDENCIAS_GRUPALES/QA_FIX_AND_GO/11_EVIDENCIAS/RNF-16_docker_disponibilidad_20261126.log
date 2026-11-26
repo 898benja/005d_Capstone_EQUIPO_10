@@ -1,0 +1,10 @@
+COMANDO: docker.exe info --format {{.ServerVersion}}
+FECHA_HORA: 2026-11-26T04:02:55.684660-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+
+
+STDERR:
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+

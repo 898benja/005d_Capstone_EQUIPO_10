@@ -1,0 +1,34 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\profile_search_26.py
+FECHA_HORA: 2026-11-26T03:59:29.252426-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 1
+STDOUT:
+{"date": "2026-11-26T03:59:28.848599-03:00", "commit_base": "0bf69c4", "environment": "Django APIClient, SQLite temporal, 100 prestadores ficticios, sin red", "endpoint": "GET /api/v1/providers/ con b�squeda y coordenadas", "status_code": 200, "providers_seeded": 100, "query_count": 3, "sql_total_ms": 16.0, "request_elapsed_ms": 996.716, "method_counts": {"SELECT": 3}, "result_count": 100}
+
+STDERR:
+Traceback (most recent call last):
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque est� siendo utilizado por otro proceso: '<USER_HOME>\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{1901969b-fbb9-40b7-ab94-315ddc3db016}\\Temp\\fixgo_qa_profile_fkib2_4a\\qa.sqlite3'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_package_20261118\profile_search_26.py", line 7, in <module>
+    with tempfile.TemporaryDirectory(prefix='fixgo_qa_profile_') as temp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "<USER_HOME>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque est� siendo utilizado por otro proceso: '<USER_HOME>\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{1901969b-fbb9-40b7-ab94-315ddc3db016}\\Temp\\fixgo_qa_profile_fkib2_4a\\qa.sqlite3'
+

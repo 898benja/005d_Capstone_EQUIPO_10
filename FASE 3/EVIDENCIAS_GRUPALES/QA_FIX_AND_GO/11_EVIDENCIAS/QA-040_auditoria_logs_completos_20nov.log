@@ -1,0 +1,6 @@
+2026-11-20 | Backend local Docker | 7393 lineas del contenedor auditadas
+0 coincidencias de bearer token completo; 0 numeros de tarjeta de 16 digitos; 0 asignaciones de token de 12+ caracteres
+12 coincidencias de password= en fragmentos de codigo de trazas: mismo identificador de variable, no valor literal observado
+24 cabeceras de Traceback en logs internos, asociadas al menos en muestra a fallos de notificaciones; no equivalen a trazas mostradas al usuario
+Busqueda por patrones: no constituye auditoria exhaustiva de secretos ni prueba de todas las rutas UI
+Prueba adicional del filtro PaymentTokenFilter con señuelo ficticio: decoy_absent=True; redacted_present=True. El señuelo no se registró en el log real.

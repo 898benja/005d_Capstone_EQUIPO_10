@@ -1,0 +1,7 @@
+2026-11-20 | FIX&GO commit 0bf69c4 | Node test runner en PC
+Comando: node --test mobile/tests/api.test.mjs mobile/tests/service-progress.test.mjs
+Resultado: 18 tests, 18 pass, 0 fail, 0 skipped
+QA-044: fallo de red entrega mensaje recuperable | PASS
+QA-045: 401 de actualizacion notifica solo al token afectado y permite desuscribir; conserva codigo 401 | PASS
+QA-046: siguiente paso depende de pago confirmado y reembolso domina estado antiguo | PASS
+Alcance: pruebas de logica móvil con respuestas simuladas; no equivalen a red real, pago externo ni Android físico.

@@ -1,0 +1,9 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe manage.py makemigrations --check --dry-run
+FECHA_HORA: 2026-11-26T17:14:34.977974-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+No changes detected
+
+STDERR:
+

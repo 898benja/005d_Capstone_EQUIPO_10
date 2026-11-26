@@ -1,0 +1,35 @@
+COMANDO: <USER_HOME>\OneDrive\Documentos\ChatGPT\capstone\qa_work\qa_env\Scripts\python.exe manage.py test accounts.test_verification accounts.tests --noinput --verbosity 1
+FECHA_HORA: 2026-11-26T03:31:39.228957-03:00
+COMMIT: 0bf69c4
+CODIGO_SALIDA: 0
+STDOUT:
+Found 16 test(s).
+System check identified no issues (0 silenced).
+
+STDERR:
+Creating test database for alias 'default'...
+
+..[2026-11-26 03:30:35,611] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 03:30:39,556] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 03:30:43,427] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.[2026-11-26 03:30:51,587] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-26 03:30:55,991] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+..[2026-11-26 03:31:08,190] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-26 03:31:12,145] INFO accounts.views Login exitoso: usuario #1
+[2026-11-26 03:31:12,156] INFO accounts.views Logout: usuario #1
+.[2026-11-26 03:31:16,105] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+[2026-11-26 03:31:20,038] INFO accounts.views Login exitoso: usuario #1
+.[2026-11-26 03:31:24,145] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+[2026-11-26 03:31:24,179] INFO accounts.views Perfil de prestador #1 actualizado por usuario #1
+.[2026-11-26 03:31:28,870] INFO accounts.views Nuevo usuario registrado: #1 � rol: PROVIDER
+..[2026-11-26 03:31:33,472] ERROR core.exceptions Error no manejado en API: RuntimeError
+[2026-11-26 03:31:33,472] ERROR django.request Internal Server Error: /api/v1/auth/register/
+.[2026-11-26 03:31:38,654] INFO accounts.views Nuevo usuario registrado: #1 � rol: CLIENT
+.
+----------------------------------------------------------------------
+Ran 16 tests in 71.889s
+
+OK
+Destroying test database for alias 'default'...
+
+
