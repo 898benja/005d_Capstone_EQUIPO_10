@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-26T04:02:32.491137-03:00",
+  "commit_base": "0bf69c4",
+  "endpoint": "POST /api/v1/requests/",
+  "environment": "Django APIClient, SQLite temporal, solicitudes ficticias, correo en memoria",
+  "warmup_requests": 1,
+  "measured_requests": 20,
+  "concurrency": 1,
+  "http_201": 20,
+  "errors": 0,
+  "p50_ms": 76.78165001561865,
+  "p95_ms": 89.72750004613772,
+  "p99_ms": 90.13629995752126,
+  "max_ms": 90.13629995752126,
+  "percentile_method": "nearest rank"
+}

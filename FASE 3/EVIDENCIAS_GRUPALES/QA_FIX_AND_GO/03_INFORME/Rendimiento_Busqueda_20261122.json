@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-22T13:28:22",
+  "commit_backend": "0bf69c4",
+  "endpoint": "GET /api/v1/providers/ con search y coordenadas",
+  "environment": "Docker local, SQLite, red loopback",
+  "providers_active_approved": 4,
+  "warmup_requests": 10,
+  "measured_requests": 500,
+  "concurrency": 5,
+  "http_200": 500,
+  "errors": 0,
+  "p50_ms": 106.305,
+  "p95_ms": 229.93,
+  "max_ms": 989.12,
+  "elapsed_s": 12.55,
+  "criterion_reference": "p95 < 1000 ms con 5 usuarios y 100 prestadores; solo atribuible si providers_active_approved >= 100"
+}

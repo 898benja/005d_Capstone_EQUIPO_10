@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-26T13:59:01.377907-03:00",
+  "commit_backend": "0bf69c4",
+  "endpoint": "GET /api/v1/providers/ con search y coordenadas",
+  "environment": "Windows local, Python venv, Django WSGI con threads, SQLite temporal aislada, loopback; no Docker",
+  "providers_active_approved": 100,
+  "warmup_requests": 10,
+  "measured_requests": 500,
+  "concurrency": 5,
+  "http_200": 500,
+  "errors": 0,
+  "p50_ms": 594.2885500262491,
+  "p95_ms": 902.0011000102386,
+  "p99_ms": 1001.8233000300825,
+  "max_ms": 1059.7253000014462,
+  "elapsed_s": 61.4280067999498,
+  "criterion_reference": "p95 < 1000 ms con 5 usuarios y 100 prestadores (propuesta QA para escala)",
+  "status": "Aprobado",
+  "percentile_method": "nearest rank",
+  "warmup_errors": 0
+}
