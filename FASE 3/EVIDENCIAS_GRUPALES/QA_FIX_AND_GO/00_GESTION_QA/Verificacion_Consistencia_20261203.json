@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-03T01:12:01.389438-03:00",
+  "cases": 40,
+  "states": {
+    "Aprobado": 36,
+    "Parcial": 3,
+    "Apoyo automatizado": 1
+  },
+  "nfr": 16,
+  "defects": 6,
+  "evidence_registry_rows": 102,
+  "missing_references": []
+}

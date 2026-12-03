@@ -1,0 +1,7 @@
+COMANDO: npx.cmd --yes expo-doctor
+FECHA_HORA: 2026-12-03T00:23:02.9421888-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+Running 20 checks on your project...
+20/20 checks passed. No issues detected!

@@ -1,0 +1,17 @@
+COMANDO: docker.exe compose --env-file .env.docker exec -T backend python manage.py test core.tests billing.tests --noinput
+FECHA_HORA: 2026-12-03T00:29:26.7527502-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+Found 23 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+..[2026-12-03 00:29:51,329] ERROR core.exceptions Error no manejado en API: RuntimeError
+....[2026-12-03 00:29:52,872] ERROR core.views Health check: falla de base de datos — DatabaseError
+[2026-12-03 00:29:52,876] ERROR django.request Service Unavailable: /api/v1/health/
+.................
+----------------------------------------------------------------------
+Ran 23 tests in 17.371s
+
+OK
+Destroying test database for alias 'default'...

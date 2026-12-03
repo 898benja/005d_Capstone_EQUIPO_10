@@ -1,0 +1,8 @@
+COMANDO: docker.exe compose --env-file .env.docker ps
+FECHA_HORA: 2026-12-03T00:29:26.5667716-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+NAME                    IMAGE                                                                     COMMAND                  SERVICE   CREATED             STATUS                       PORTS
+qa_cierre_7-backend-1   qa_cierre_7-backend                                                       "sh -c 'python manag…"   backend   About an hour ago   Up About an hour (healthy)   <LAN_IP>:18000->8000/tcp
+qa_cierre_7-mobile-1    sha256:87cb6637b358daaaae13998f2d0104fbe3b5d24b06db27807907f81945256404   "docker-entrypoint.s…"   mobile    5 hours ago         Up 5 hours                   127.0.0.1:18090->8090/tcp

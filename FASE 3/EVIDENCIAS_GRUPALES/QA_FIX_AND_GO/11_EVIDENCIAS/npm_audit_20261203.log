@@ -1,0 +1,27 @@
+COMANDO: npm.cmd audit --json
+FECHA_HORA: 2026-12-03T00:23:02.7725759-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {},
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 499,
+      "dev": 0,
+      "optional": 23,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 521
+    }
+  }
+}
