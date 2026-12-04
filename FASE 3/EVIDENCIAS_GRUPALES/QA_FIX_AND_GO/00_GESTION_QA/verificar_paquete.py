@@ -19,7 +19,7 @@ root = Path(__file__).resolve().parents[1]
 matrix = openpyxl.load_workbook(root / '01_MATRIZ/Casos_QA_40_Casos.xlsx', read_only=False, data_only=True)['Casos']
 rows = {matrix.cell(r, 1).value: r for r in range(7, matrix.max_row + 1)}
 states = Counter(matrix.cell(r, 12).value for r in rows.values())
-assert len(rows) == 40 and states == {'Aprobado': 36, 'Parcial': 3, 'Apoyo automatizado': 1}, states
+assert len(rows) == 40 and states == {'Aprobado': 37, 'Parcial': 2, 'Apoyo automatizado': 1}, states
 
 with (root / '00_GESTION_QA/Trazabilidad_40_Casos.csv').open(encoding='utf-8-sig', newline='') as stream:
     trace = list(csv.DictReader(stream))

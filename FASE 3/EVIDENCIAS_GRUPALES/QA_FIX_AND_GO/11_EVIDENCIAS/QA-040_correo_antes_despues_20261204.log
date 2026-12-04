@@ -1,0 +1,9 @@
+FECHA_HORA: 2026-12-04T03:55:31.953047-03:00
+COMMIT: 9e3e31f + cambios locales sin commit
+ANTES: QA-040_auditoria_actual_20261204.log observó PermissionError: / .local en 8 trazas; fallo al guardar avisos.
+CAMBIO: EMAIL_FILE_PATH configurable; Compose usa /data/emails y Dockerfile crea directorio escribible por app.
+COMANDO: docker compose --env-file .env.docker exec -T backend python manage.py shell -c <prueba de correo ficticio incorporada en este script>
+CODIGO_SALIDA: 0
+SALIDA: 23 objects imported automatically (use -v 2 for details). |  | backend_filebased True path_writable True send_result 1 new_files 1
+ERROR: ninguno
+LIMITE: valida almacenamiento local de avisos en Docker; no verifica entrega SMTP ni clasifica los 24 Traceback del 20-11.
