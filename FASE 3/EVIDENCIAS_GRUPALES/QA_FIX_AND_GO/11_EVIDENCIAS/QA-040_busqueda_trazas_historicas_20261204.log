@@ -1,0 +1,17 @@
+FECHA_HORA: 2026-12-04T06:29:49.321455-03:00
+COMMIT_SOFTWARE: 7a9a50f (rama qa/cierre-7)
+COMMIT_DOSSIER_BASE: 6a542f6 (rama codex/fase3-qa-evidencias, local al momento de esta búsqueda)
+OBJETIVO: localizar el log bruto de 20-11-2026 que originó el recuento de 24 Traceback.
+COMANDO_1: rg -l "Traceback (most recent call last):|7393 lineas|24 cabeceras" qa_work outputs github_upload_tmp -g *.log -g *.txt -g *.md -g *.json
+CODIGO_SALIDA_1: 0; RESULTADO: se hallaron resúmenes y trazas de otras fechas, no el log bruto de 7393 líneas del 20-11.
+COMANDO_2: git log --all --name-only --pretty=format: -- FASE 3/EVIDENCIAS_GRUPALES/QA_FIX_AND_GO/11_EVIDENCIAS/*QA-040*
+CODIGO_SALIDA_2: 0; RESULTADO: historial contiene resumen QA-040 del 20-11 y logs del 04-12, sin log bruto histórico.
+COMANDO_3: rg -l "Traceback (most recent call last):|7393 lineas|24 cabeceras" <DOWNLOADS> -g *.log -g *.txt -g *.md -g *.json
+CODIGO_SALIDA_3: 1; RESULTADO: ninguna coincidencia en esos formatos en Descargas.
+COMANDO_4: docker ps -a --format nombres/creación/estado
+CODIGO_SALIDA_4: 0; RESULTADO: contenedores disponibles creados desde 02-12-2026; ninguno del 20-11.
+COMANDO_5: docker logs --since 2026-11-20 --until 2026-11-21 fix-and-go-backend-1
+CODIGO_SALIDA_5: 0; RESULTADO: sin líneas; ese contenedor fue creado el 02-12.
+CONCLUSIÓN: el resumen acredita 24 cabeceras, pero no permite identificar causa, severidad y versión de cada evento. No se clasifican individualmente ni se marca QA-040 aprobado.
+DATOS ACTUALES SEPARADOS: el 04-12 se observó DEF-007 (PermissionError al guardar avisos); su reprueba local pasó. No se atribuye retrospectivamente a las 24 trazas.
+SIGUIENTE PASO: recuperar el export bruto original o repetir una auditoría nueva bajo una versión identificada; conservar QA-040 Parcial.
