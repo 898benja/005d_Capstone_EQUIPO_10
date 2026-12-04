@@ -1,0 +1,45 @@
+COMANDO: npm.cmd test
+FECHA_HORA: 2026-12-03T00:23:02.7353557-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+
+> mobile@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ envía token y JSON al endpoint de Django (1949.2488ms)
+✔ login no envía Authorization (1.4487ms)
+✔ conserva el código 401 para cerrar sesión (2.2201ms)
+✔ expone errores de validación por campo (1.9419ms)
+✔ presenta credenciales inválidas sin detalles técnicos (17.4235ms)
+✔ respuesta HTML no se interpreta como JSON válido (4.5611ms)
+✔ fallo de red entrega un mensaje recuperable (2.747ms)
+✔ catálogos recorren páginas sin seguir URLs externas (3.7504ms)
+✔ health valida identidad del servidor (3.3104ms)
+✔ no pierde errores de campo cuando hay un error general (4.1437ms)
+✔ no muestra HTML ni trazas del servidor (3.1791ms)
+✔ un reclamo inexistente puede responder JSON null (2.4947ms)
+✔ una respuesta vacía 204 es válida (1.5997ms)
+✔ un error HTML 503 muestra disponibilidad sin detalles técnicos (2.0344ms)
+✔ una respuesta JSON malformada no pasa por una respuesta válida (483.061ms)
+✔ un 401 de actualización notifica solo el token afectado y permite desuscribir (12.794ms)
+✔ rechaza coordenadas inválidas y acepta Santiago (655.5754ms)
+✔ mensajes inválidos y prestadores desconocidos no activan navegación (528.0057ms)
+✔ web PDF data URL preserves exact document bytes without its prefix (1860.398ms)
+✔ native raw Base64 is unchanged (0.6302ms)
+✔ missing, malformed and non-Base64 inputs are rejected (1.3925ms)
+✔ 3 MB boundary uses decoded size and rejects even one extra byte (254.9448ms)
+✔ acepta PDF nativo y elimina prefijo del navegador (653.1034ms)
+✔ rechaza carga ausente y archivo que no es PDF (3.5714ms)
+✔ acepta el límite de 3 MB y rechaza un byte más (146.7511ms)
+✔ rechaza PDF incompleto (1.0479ms)
+✔ el siguiente paso depende de pago confirmado, no solo cotización aceptada (656.2536ms)
+✔ el reembolso domina el estado antiguo del trabajo (1.6616ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28340.9264

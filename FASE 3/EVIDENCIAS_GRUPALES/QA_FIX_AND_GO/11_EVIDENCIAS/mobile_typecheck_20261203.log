@@ -1,0 +1,8 @@
+COMANDO: npm.cmd run typecheck
+FECHA_HORA: 2026-12-03T00:23:03.1303494-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+
+> mobile@1.0.0 typecheck
+> tsc --noEmit

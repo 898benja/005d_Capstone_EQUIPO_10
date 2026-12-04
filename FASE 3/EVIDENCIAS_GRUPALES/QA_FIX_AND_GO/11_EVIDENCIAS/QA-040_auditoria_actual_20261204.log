@@ -1,0 +1,11 @@
+FECHA_HORA: 2026-12-04T03:53:39.062270-03:00
+COMMIT: 9e3e31f
+COMANDO: docker compose --env-file .env.docker logs --no-color backend
+CODIGO_SALIDA: 0
+LINEAS_LEIDAS: 214
+CABECERAS_TRACEBACK: 10
+LINEAS_ERROR_CRITICAL: 5
+TIPOS_EXCEPCION_APROXIMADOS: {'PermissionError': 8, 'no clasificado': 2}
+PATRONES_SENSIBLES_CONTEO: {'authorization_bearer': 0, 'card_16_digits': 0, 'password_assignment': 5, 'token_assignment': 0}
+LIMITE: inspección de patrones del contenedor actual; no reemplaza el log bruto histórico de 20-11 ni prueba exhaustiva de ausencia de secretos.
+PRIVACIDAD: se omiten líneas brutas, valores de tokens, contraseñas y rutas personales.

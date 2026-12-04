@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02T23:06:01.999032-03:00",
+  "endpoint": "GET /api/v1/providers/ con search y coordenadas",
+  "environment": "Docker Compose aislado, Gunicorn 4 workers, SQLite, 127.0.0.1:18100",
+  "providers_active_approved": 500,
+  "warmup_requests": 10,
+  "warmup_errors": 0,
+  "measured_requests": 500,
+  "concurrency": 20,
+  "http_200": 500,
+  "errors": 0,
+  "p50_ms": 245.48254999899655,
+  "p95_ms": 442.1451999951387,
+  "p99_ms": 859.6467999959714,
+  "max_ms": 872.7391000065836,
+  "elapsed_s": 6.989324699999997,
+  "criterion": "p95 < 2500 ms, 500/500 HTTP 200, count=500",
+  "status": "Aprobado",
+  "error_types": []
+}

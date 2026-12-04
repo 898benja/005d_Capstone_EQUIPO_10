@@ -1,0 +1,7 @@
+COMANDO: C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe 00_GESTION_QA\verificar_paquete.py
+FECHA_HORA: 2026-12-03T01:04:03.5368402-03:00
+COMMIT: 96804d1 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+Casos: 40 {'Aprobado': 36, 'Parcial': 3, 'Apoyo automatizado': 1}
+Rutas faltantes: 0 Hashes incorrectos: 0

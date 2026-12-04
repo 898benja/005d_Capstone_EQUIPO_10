@@ -1,0 +1,24 @@
+FECHA_HORA_REGISTRO: 2026-12-04T03:46:43.877140-03:00
+COMMIT_SOFTWARE_LOCAL: 9e3e31f (backend PDF en 360261e; cambios locales de infraestructura no publicados)
+ENTORNO: app web http://localhost:18090/; backend Docker QA http://192.168.1.14:18000/; datos ficticios
+EJECUTOR_MANUAL: Felipe Arce; capturas aportadas en esta conversación el 04-12-2026
+VARIANTE_1: PDF 0 bytes rechazado en selector con aviso de lectura. No se envió al backend.
+VARIANTE_2: texto con extensión .pdf rechazado en selector como PDF inválido.
+VARIANTE_3: PDF estructuralmente válido de 3200798 bytes rechazado por superar 3 MB.
+VARIANTE_4: %PDF-1.4 + 120 letras A + %%EOF seleccionado; al enviar formulario el backend respondió Adjunta un PDF válido.
+VARIANTE_5: PDF válido ficticio de 431 bytes aceptado; interfaz mostró Postulación recibida y En revisión.
+COMANDO_BACKEND: docker compose --env-file .env.docker exec -T backend python manage.py test accounts.test_verification.PdfStructureTests --noinput --verbosity 1
+CODIGO_SALIDA_BACKEND: 0; 2 tests OK
+COMANDO_INTEGRIDAD: Get-FileHash -Algorithm SHA256 del PDF ficticio; django shell lee CV del último ProviderProfile sin mostrar datos personales
+SHA256_PDF_ORIGINAL: 59BE5D5FCFFF9756BB58C04EF3A981E106565D58B6C2ACB2FF1AABBE37112724
+RESULTADO_BASE: profile_id 3; verification_status PENDING; cv_bytes 431; SHA256 guardado idéntico
+CODIGO_SALIDA_INTEGRIDAD: 0
+LIMITE: aceptación demostrada en web local y backend Docker; no acredita publicación GitHub ni repetición Android de las negativas.
+CAPTURA QA-005_web_cv_vacio_rechazado_20261204.png SHA256 eec7717fb24443016b4b08a4088a5fc868f3fd96f934755becb724f0532bcfb0
+CAPTURA QA-005_web_texto_no_pdf_rechazado_20261204.png SHA256 2a7893d5829d2a90b041007fa0a4d94308723b5b6d1732bc31da41e23dd4cb2d
+CAPTURA QA-005_web_mayor_3mb_rechazado_20261204.png SHA256 6b36c54df0cba9ea4a16f6d04a2a45639b5e565125c8c16aa80fb663db85bc38
+CAPTURA QA-005_web_pdf_falso_rechazado_20261204.png SHA256 f310e8784744aeeb00132bd27d72ee4ab24ea78ad3550515bbbc85e4f4516579
+CAPTURA QA-005_web_pdf_valido_postulacion_20261204.png SHA256 98245ef6ff8f7e83df1360c02745d31f3caff7b2489d35d587a91f18f87bffaf
+COMANDO_NO_ALMACENAMIENTO: docker compose --env-file .env.docker exec -T backend python manage.py shell -c <comparar SHA-256 de CV guardados con PDF falso>
+CODIGO_SALIDA_NO_ALMACENAMIENTO: 0
+RESULTADO_NO_ALMACENAMIENTO: cv_checked 3; fake_pdf_stored_matches 0

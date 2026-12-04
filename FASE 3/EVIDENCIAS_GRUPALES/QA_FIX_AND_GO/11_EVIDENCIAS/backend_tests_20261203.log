@@ -1,0 +1,66 @@
+COMANDO: docker compose --env-file .env.docker exec -T backend python manage.py test --noinput
+FECHA_HORA: 2026-12-03T00:24:23.2333296-03:00
+COMMIT: 0bf69c4 + cambios locales sin commit
+CODIGO_SALIDA: 0
+SALIDA:
+Found 100 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+....[2026-12-03 00:24:35,162] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+.[2026-12-03 00:24:36,417] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+.[2026-12-03 00:24:37,326] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+.[2026-12-03 00:24:39,055] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+..[2026-12-03 00:24:40,131] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+..[2026-12-03 00:24:42,743] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+[2026-12-03 00:24:43,944] INFO accounts.views Login exitoso: usuario #1
+[2026-12-03 00:24:43,963] INFO accounts.views Logout: usuario #1
+.[2026-12-03 00:24:44,759] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+[2026-12-03 00:24:45,573] INFO accounts.views Login exitoso: usuario #1
+.[2026-12-03 00:24:46,233] INFO accounts.views Nuevo usuario registrado: #1 — rol: PROVIDER
+[2026-12-03 00:24:46,249] INFO accounts.views Perfil de prestador #1 actualizado por usuario #1
+.[2026-12-03 00:24:47,094] INFO accounts.views Nuevo usuario registrado: #1 — rol: PROVIDER
+..[2026-12-03 00:24:47,841] ERROR core.exceptions Error no manejado en API: RuntimeError
+[2026-12-03 00:24:47,842] ERROR django.request Internal Server Error: /api/v1/auth/register/
+.[2026-12-03 00:24:48,618] INFO accounts.views Nuevo usuario registrado: #1 — rol: CLIENT
+..[2026-12-03 00:24:48,809] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+.....................[2026-12-03 00:24:49,886] INFO services.views Solicitud #1 cancelada por cliente #1
+.......[2026-12-03 00:24:50,278] ERROR django.request Service Unavailable: /api/v1/webpay/return/
+...[2026-12-03 00:24:50,381] INFO services.views Solicitud #1 cancelada por cliente #1
+..........[2026-12-03 00:24:50,614] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+[2026-12-03 00:24:50,622] INFO accounts.views Perfil de prestador #1 actualizado por usuario #2
+.[2026-12-03 00:24:50,637] INFO services.views Solicitud #1 creada por cliente #1 al prestador #2
+..........[2026-12-03 00:25:18,852] ERROR core.exceptions Error no manejado en API: RuntimeError
+....[2026-12-03 00:25:21,177] ERROR core.views Health check: falla de base de datos — DatabaseError
+[2026-12-03 00:25:21,178] ERROR django.request Service Unavailable: /api/v1/health/
+.......[2026-12-03 00:25:21,669] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:21,681] INFO services.views Solicitud #1 cancelada por cliente #1
+.[2026-12-03 00:25:21,730] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:21,757] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:21,767] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+[2026-12-03 00:25:21,844] INFO services.views Servicio de solicitud #1 iniciado por prestador #2
+[2026-12-03 00:25:21,903] INFO services.views Servicio de solicitud #1 completado (marcado por usuario #1)
+[2026-12-03 00:25:21,934] INFO services.views Valoración de solicitud #1 creada por cliente #1 — 5★
+.[2026-12-03 00:25:22,001] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:22,027] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+[2026-12-03 00:25:22,060] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+[2026-12-03 00:25:22,094] INFO services.views Solicitud #1 cancelada por cliente #1
+.[2026-12-03 00:25:22,136] INFO services.views Solicitud #2 creada por cliente #1 al prestador #2
+.[2026-12-03 00:25:22,181] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:22,201] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+....[2026-12-03 00:25:22,361] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:22,491] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:22,524] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:22,537] INFO services.views Cotización #1 rechazada por cliente #1 (solicitud #1)
+[2026-12-03 00:25:22,552] INFO services.views Cotización #2 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:22,574] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:22,589] INFO services.views Cotización #1 aceptada por cliente #1 (solicitud #1)
+.[2026-12-03 00:25:22,617] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+[2026-12-03 00:25:22,629] INFO services.views Cotización #1 retirada por prestador #2 (solicitud #1)
+[2026-12-03 00:25:22,645] INFO services.views Cotización #2 creada por prestador #2 para solicitud #1 — $35,000 CLP
+.[2026-12-03 00:25:22,665] INFO services.views Cotización #1 creada por prestador #2 para solicitud #1 — $35,000 CLP
+...
+----------------------------------------------------------------------
+Ran 100 tests in 50.934s
+
+OK
+Destroying test database for alias 'default'...
